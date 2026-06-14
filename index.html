@@ -1,0 +1,1908 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>תיק מקרה · דורון, 54 — סיכום קליני לקבוצה</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#27424d;        /* צפחה עמוקה */
+  --ink-soft:#3d5a66;
+  --slate:#50808E;      /* צפחה-טורקיז */
+  --sage:#84B59F;       /* מרווה */
+  --sage-deep:#5d9180;
+  --mist:#f1f6f4;       /* רקע מרווה בהיר */
+  --mist-2:#e4eeea;
+  --paper:#fbfdfc;
+  --line:#d9e6e1;
+  --body:#44565c;
+  --muted:#7b8f94;
+  --clay:#c2703e;       /* חימר — סימון קליני, במשורה */
+  --clay-soft:#f8ece3;
+  --gold:#b98a2f;
+  --radius:14px;
+  --font-display:"Frank Ruhl Libre", "Times New Roman", serif;
+  --font-body:"Heebo", "Segoe UI", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{
+  font-family:var(--font-body);
+  background:var(--paper);
+  color:var(--body);
+  font-size:16px;
+  line-height:1.75;
+}
+::selection{background:var(--sage);color:#fff}
+
+/* ============ מעטפת ============ */
+.shell{display:grid;grid-template-columns:300px 1fr;min-height:100vh}
+
+/* ============ סרגל צד ============ */
+.sidebar{
+  background:
+    radial-gradient(120% 60% at 100% 0%, rgba(80,128,142,.35) 0%, transparent 55%),
+    radial-gradient(90% 50% at 0% 100%, rgba(105,162,151,.28) 0%, transparent 50%),
+    var(--ink);
+  color:#dbe8e3;
+  padding:2rem 1.5rem 2.5rem;
+  position:sticky;top:0;height:100vh;overflow-y:auto;
+  scrollbar-width:thin;scrollbar-color:var(--slate) transparent;
+}
+.brand{margin-bottom:1.6rem}
+.brand .eyebrow{
+  font-size:.72rem;letter-spacing:.14em;color:var(--sage);
+  text-transform:uppercase;font-weight:600;
+}
+.brand h1{
+  font-family:var(--font-display);font-weight:900;font-size:1.7rem;color:#fff;line-height:1.25;margin-top:.2rem;
+}
+.brand .sub{font-size:.82rem;color:#9fb8b0;margin-top:.35rem}
+.authors{
+  display:flex;align-items:center;gap:.5rem;margin-top:.85rem;
+  padding-top:.85rem;border-top:1px solid rgba(255,255,255,.1);
+}
+.authors .lbl{font-size:.68rem;letter-spacing:.1em;color:#7f9890;text-transform:uppercase;font-weight:600;flex-shrink:0}
+.authors .names{display:flex;gap:.3rem;flex-wrap:wrap}
+.authors .nm{
+  font-size:.74rem;font-weight:600;color:#cfe0da;
+  background:rgba(132,181,159,.14);border:1px solid rgba(132,181,159,.3);
+  border-radius:999px;padding:.16rem .55rem;
+}
+.pseudo-badge{
+  display:inline-flex;align-items:center;gap:.4rem;
+  margin-top:.7rem;padding:.22rem .65rem;border-radius:999px;
+  background:rgba(132,181,159,.16);border:1px solid rgba(132,181,159,.4);
+  font-size:.72rem;color:#bcd8cd;
+}
+.pseudo-badge::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sage)}
+
+/* טאבים */
+.tabs{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:.3rem;margin:1.4rem 0 1.7rem;background:rgba(255,255,255,.06);padding:.3rem;border-radius:12px}
+.tab-btn{
+  font-family:var(--font-body);font-size:.76rem;font-weight:600;
+  border:none;border-radius:9px;padding:.5rem .18rem;cursor:pointer;
+  background:transparent;color:#a9c3bb;transition:background .2s,color .2s;
+}
+.tab-btn:hover{color:#fff}
+.tab-btn.active{background:var(--sage);color:var(--ink)}
+.tab-btn:focus-visible{outline:2px solid var(--sage);outline-offset:2px}
+
+/* ציר זמן קליני בניווט */
+.nav-title{font-size:.72rem;letter-spacing:.13em;color:#8fa9a1;font-weight:600;margin-bottom:.8rem}
+.spine{position:relative;padding-right:1.05rem}
+.spine::before{
+  content:"";position:absolute;right:.32rem;top:.5rem;bottom:.6rem;
+  width:2px;background:linear-gradient(var(--slate),var(--sage));border-radius:2px;opacity:.55;
+}
+.spine .node{position:relative;margin-bottom:1.15rem}
+.spine .node::before{
+  content:"";position:absolute;right:-1.05rem;top:.42rem;width:11px;height:11px;border-radius:50%;
+  background:var(--ink);border:2.5px solid var(--sage);
+}
+.node-label{font-size:.95rem;font-weight:700;color:#fff;display:block;text-decoration:none}
+.node-label:hover{color:var(--sage)}
+.node-meta{font-size:.72rem;color:#8fa9a1}
+.node ul{list-style:none;margin-top:.35rem}
+.node ul a{
+  display:block;font-size:.82rem;color:#aec6be;text-decoration:none;
+  padding:.18rem .55rem .18rem 0;border-right:2px solid transparent;margin-right:-.6rem;
+  transition:color .15s,border-color .15s;
+}
+.node ul a:hover{color:#fff}
+.node ul a.active{color:#fff;border-right-color:var(--sage)}
+.nav-pane{display:none}
+.nav-pane.visible{display:block}
+
+.side-actions{margin-top:1.6rem;display:flex;gap:.5rem;flex-wrap:wrap;}
+.side-actions button{
+  flex:1;min-width:30%;font-family:var(--font-body);font-size:.76rem;font-weight:600;
+  background:transparent;border:1px solid rgba(255,255,255,.25);color:#cfe0da;
+  border-radius:8px;padding:.4rem .3rem;cursor:pointer;transition:border-color .2s,color .2s;
+}
+.side-actions button:hover{border-color:var(--sage);color:#fff}
+
+/* ============ תוכן ============ */
+.main{padding:2.6rem clamp(1.5rem,4vw,5rem) 5rem;width:100%;display:flex;justify-content:center}
+.pane{display:none;width:100%;max-width:1080px}
+.pane.visible{display:block}
+
+/* כותרת עמוד */
+.page-head{margin-bottom:2.2rem}
+.page-head .crumb{font-size:.78rem;letter-spacing:.12em;color:var(--sage-deep);font-weight:600}
+.page-head h2{
+  font-family:var(--font-display);font-weight:900;font-size:2.3rem;color:var(--ink);line-height:1.2;margin:.25rem 0 .5rem;
+}
+.page-head p{max-width:70ch;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.chip{
+  font-size:.78rem;font-weight:600;color:var(--ink-soft);
+  background:var(--mist);border:1px solid var(--line);
+  border-radius:999px;padding:.28rem .8rem;
+}
+.chip strong{color:var(--ink)}
+
+/* פרק */
+.chapter{margin-bottom:2.6rem}
+.chapter-head{display:flex;align-items:baseline;gap:.8rem;margin-bottom:1.05rem;padding-bottom:.55rem;border-bottom:2px solid var(--mist-2)}
+.session-tag{
+  flex-shrink:0;font-size:.7rem;font-weight:700;letter-spacing:.08em;
+  color:#fff;background:var(--slate);border-radius:7px;padding:.22rem .6rem;
+}
+.session-tag.intake{background:var(--sage-deep)}
+.session-tag.synth{background:var(--ink)}
+.chapter-head h3{font-family:var(--font-display);font-weight:700;font-size:1.55rem;color:var(--ink)}
+.chapter-lede{color:var(--muted);font-size:.92rem;margin:-.5rem 0 1.1rem}
+
+/* אקורדיון */
+details.acc{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.85rem;overflow:hidden;
+  box-shadow:0 1px 3px rgba(39,66,77,.05);
+}
+details.acc[open]{box-shadow:0 6px 18px rgba(39,66,77,.08)}
+details.acc>summary{
+  list-style:none;cursor:pointer;display:flex;align-items:center;gap:.75rem;
+  padding:.95rem 1.2rem;font-weight:700;color:var(--ink);font-size:1.04rem;
+  transition:background .15s;
+}
+details.acc>summary::-webkit-details-marker{display:none}
+details.acc>summary:hover{background:var(--mist)}
+details.acc>summary:focus-visible{outline:2px solid var(--sage-deep);outline-offset:-2px}
+.acc .twist{
+  flex-shrink:0;width:1.45rem;height:1.45rem;border-radius:7px;
+  background:var(--mist-2);color:var(--ink-soft);
+  display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  transition:transform .25s,background .2s;
+}
+details.acc[open] .twist{transform:rotate(90deg);background:var(--sage);color:#fff}
+.acc-body{padding:.2rem 1.25rem 1.3rem;border-top:1px dashed var(--line)}
+.acc-body>*+*{margin-top:.85rem}
+
+/* תתי-נושאים */
+.sub{padding-right:1rem;border-right:3px solid var(--mist-2)}
+.sub h5{font-size:.98rem;color:var(--ink);font-weight:700;margin-bottom:.15rem}
+.sub p{font-size:.95rem}
+.sub+.sub{margin-top:1rem}
+
+/* ציטוט מטופל */
+.quote{
+  background:var(--mist);border-radius:12px;padding:1rem 1.2rem;
+  font-family:var(--font-display);font-size:1.06rem;font-weight:500;color:var(--ink);
+  position:relative;
+}
+.quote::before{
+  content:"”";position:absolute;top:-.4rem;left:.8rem;
+  font-size:3rem;color:var(--sage);opacity:.55;font-family:var(--font-display);
+}
+.quote .who{display:block;font-family:var(--font-body);font-size:.75rem;font-weight:600;color:var(--sage-deep);margin-top:.45rem}
+
+/* תיבת המשגה / הדגשה קלינית */
+.clin{
+  background:var(--clay-soft);border:1px solid #ecd6c5;border-radius:12px;
+  padding:.95rem 1.15rem;font-size:.94rem;color:#6a4a33;
+}
+.clin b{color:var(--clay)}
+.note{
+  background:var(--mist);border:1px solid var(--line);border-radius:12px;
+  padding:.95rem 1.15rem;font-size:.94rem;
+}
+.note b{color:var(--ink)}
+
+/* רשימות */
+ul.clean{list-style:none}
+ul.clean li{position:relative;padding-right:1.25rem;margin-bottom:.5rem;font-size:.96rem}
+ul.clean li::before{
+  content:"";position:absolute;right:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--sage);
+}
+ul.clean li b{color:var(--ink)}
+
+/* ============ טאב תמצית ============ */
+.grid{display:grid;gap:1rem}
+.grid.c2{grid-template-columns:1fr 1fr}
+.grid.c3{grid-template-columns:repeat(3,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;box-shadow:0 1px 3px rgba(39,66,77,.05);
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(39,66,77,.1)}
+.mech .m,.issue,.axis{transition:transform .18s ease,box-shadow .18s ease}
+.mech .m:hover,.issue:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(39,66,77,.1)}
+@media (prefers-reduced-motion: reduce){
+  .card,.mech .m,.issue,.axis{transition:none}
+  .card:hover,.mech .m:hover,.issue:hover{transform:none}
+}
+.card h4{
+  font-size:.78rem;letter-spacing:.1em;font-weight:700;color:var(--sage-deep);
+  margin-bottom:.6rem;display:flex;align-items:center;gap:.45rem;
+}
+.card h4::after{content:"";flex:1;height:1px;background:var(--mist-2)}
+.card ul.clean li{font-size:.9rem;margin-bottom:.35rem}
+.mini{
+  background:var(--mist);border:none;border-radius:12px;padding:.95rem 1rem;
+}
+.mini .t{font-weight:700;color:var(--ink);font-size:.95rem;display:block;margin-bottom:.15rem}
+.mini p{font-size:.85rem;line-height:1.6}
+.pivot{
+  background:linear-gradient(135deg,var(--ink),var(--slate));
+  color:#e9f2ef;border-radius:var(--radius);padding:1.3rem 1.5rem;margin-top:1rem;
+}
+.pivot .t{font-family:var(--font-display);font-weight:700;font-size:1.2rem;color:#fff;display:block;margin-bottom:.3rem}
+.pivot p{font-size:.93rem;color:#cfe0da}
+.theme-num{
+  flex-shrink:0;width:1.6rem;height:1.6rem;border-radius:50%;
+  background:var(--ink);color:#fff;display:grid;place-items:center;
+  font-size:.8rem;font-weight:700;
+}
+
+/* סיכום אינטגרטיבי */
+.synth-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}
+
+footer{
+  margin-top:3.5rem;padding-top:1.2rem;border-top:1px solid var(--line);
+  font-size:.78rem;color:var(--muted);
+}
+
+/* ============ רכיבי טאב MBCT ============ */
+.mode-compare{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin-top:.4rem}
+.mode-compare .col{padding:1.1rem 1.25rem}
+.mode-compare .doing{background:#f4f0ec}
+.mode-compare .being{background:var(--mist)}
+.mode-compare .col h5{font-family:var(--font-display);font-size:1.12rem;margin-bottom:.7rem;display:flex;align-items:center;gap:.5rem}
+.mode-compare .doing h5{color:#9a6a45}
+.mode-compare .being h5{color:var(--sage-deep)}
+.mode-compare .row{font-size:.88rem;margin-bottom:.6rem;line-height:1.55}
+.mode-compare .row b{display:block;font-size:.72rem;letter-spacing:.05em;color:var(--muted);font-weight:600;margin-bottom:.05rem}
+.mode-mid{text-align:center;padding:.6rem;background:var(--ink);color:#cfe0da;font-size:.85rem;font-weight:500}
+
+/* תרשים זרימה אופקי */
+.flow{display:flex;align-items:stretch;gap:0;margin:.4rem 0 .2rem;flex-wrap:wrap}
+.flow .step{
+  flex:1;min-width:150px;background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.85rem .9rem;position:relative;
+}
+.flow .step .n{font-size:.7rem;font-weight:700;color:var(--sage-deep);letter-spacing:.08em}
+.flow .step .h{font-weight:700;color:var(--ink);font-size:.98rem;margin:.15rem 0 .25rem}
+.flow .step p{font-size:.83rem;line-height:1.5}
+.flow .arrow{display:flex;align-items:center;color:var(--sage);font-size:1.4rem;padding:0 .35rem}
+.hourglass-cap{font-size:.8rem;color:var(--muted);text-align:center;margin-top:.5rem}
+
+/* כרטיס מנגנון */
+.mech{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:.4rem}
+.mech .m{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.15rem;box-shadow:0 1px 3px rgba(39,66,77,.05)}
+.mech .m .ico{width:2.4rem;height:2.4rem;border-radius:11px;background:var(--mist);display:grid;place-items:center;font-size:1.25rem;margin-bottom:.6rem}
+.mech .m h5{font-size:1.02rem;color:var(--ink);margin-bottom:.35rem}
+.mech .m p{font-size:.86rem;line-height:1.55}
+
+/* תיבת דה-צנטרינג */
+.reframe{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:.8rem;margin-top:.6rem}
+.reframe .side{padding:.9rem 1.05rem;border-radius:12px;font-size:.92rem}
+.reframe .from{background:#f4f0ec;color:#7a5638}
+.reframe .to{background:var(--mist);color:var(--ink)}
+.reframe .from b,.reframe .to b{display:block;font-size:.68rem;letter-spacing:.08em;font-weight:700;margin-bottom:.2rem;opacity:.8}
+.reframe .mid{font-size:1.5rem;color:var(--sage)}
+
+/* עמודות עמדה */
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:.4rem}
+.pillar{background:var(--mist);border-radius:12px;padding:1rem 1.1rem}
+.pillar .t{font-weight:700;color:var(--ink);font-size:1rem;margin-bottom:.3rem;display:flex;align-items:center;gap:.4rem}
+.pillar p{font-size:.85rem;line-height:1.55}
+.pillar em{color:var(--clay);font-style:normal;font-weight:600}
+
+/* שורת תיוג affect */
+.label-row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:.5rem}
+.label-row .bad,.label-row .good{border-radius:12px;padding:.8rem 1rem;font-size:.9rem}
+.label-row .bad{background:#f6e9e6;border:1px solid #e9cfc8}
+.label-row .good{background:var(--mist);border:1px solid var(--mist-2)}
+.label-row .tag{font-weight:700;font-size:.78rem;display:block;margin-bottom:.2rem}
+.label-row .bad .tag{color:#b15a47}
+.label-row .good .tag{color:var(--sage-deep)}
+
+/* בנק שאלות */
+.qbank{columns:2;column-gap:1.4rem;margin-top:.3rem}
+.qbank li{break-inside:avoid;margin-bottom:.5rem;font-size:.9rem;list-style:none;position:relative;padding-right:1.1rem}
+.qbank li::before{content:"›";position:absolute;right:0;color:var(--sage);font-weight:700}
+.qbank li.warn{color:var(--clay);font-weight:600}
+
+/* טבלת סינון */
+.screen-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:.4rem}
+.screen-grid .ok,.screen-grid .caution{border-radius:12px;padding:1rem 1.15rem}
+.screen-grid .ok{background:var(--mist);border:1px solid var(--mist-2)}
+.screen-grid .caution{background:var(--clay-soft);border:1px solid #ecd6c5}
+.screen-grid h5{font-size:.95rem;margin-bottom:.5rem;display:flex;align-items:center;gap:.4rem}
+.screen-grid .ok h5{color:var(--sage-deep)}
+.screen-grid .caution h5{color:var(--clay)}
+
+/* גשר לשלב 3 */
+.bridge{
+  background:linear-gradient(135deg,var(--ink),var(--slate));color:#e9f2ef;
+  border-radius:var(--radius);padding:1.3rem 1.5rem;margin-top:1rem;
+}
+.bridge .t{font-family:var(--font-display);font-weight:700;font-size:1.2rem;color:#fff;display:block;margin-bottom:.3rem}
+.bridge p{font-size:.92rem;color:#cfe0da}
+
+/* רשימת מקורות */
+.refs{list-style:none;display:grid;gap:.5rem}
+.refs li{font-size:.86rem;padding-right:1.1rem;position:relative;color:var(--body)}
+.refs li::before{content:"";position:absolute;right:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--slate)}
+.refs li b{color:var(--ink)}
+.refs li span{color:var(--muted);font-size:.8rem}
+
+/* ============ רספונסיבי ============ */
+/* ============ שער סיסמה ============ */
+#gate{
+  position:fixed;inset:0;z-index:1000;background:var(--ink);
+  display:flex;align-items:center;justify-content:center;padding:1.5rem;
+}
+#gate.hidden{display:none}
+.gate-card{
+  background:var(--paper);border-radius:18px;max-width:400px;width:100%;
+  padding:2.4rem 2.2rem;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.4);
+}
+.gate-card .lock{font-size:2rem;margin-bottom:.6rem}
+.gate-card .eyebrow{font-size:.72rem;letter-spacing:.14em;color:var(--sage-deep);text-transform:uppercase;font-weight:700}
+.gate-card h1{font-family:var(--font-display);font-weight:900;font-size:1.55rem;color:var(--ink);margin:.3rem 0 .2rem}
+.gate-card p{font-size:.88rem;color:var(--muted);margin-bottom:1.3rem}
+.gate-card input{
+  width:100%;font-family:var(--font-body);font-size:1rem;text-align:center;
+  padding:.7rem .9rem;border:1.5px solid var(--line);border-radius:10px;
+  background:#fff;color:var(--ink);margin-bottom:.7rem;
+}
+.gate-card input:focus{outline:none;border-color:var(--sage)}
+.gate-card button{
+  width:100%;font-family:var(--font-body);font-size:.95rem;font-weight:700;
+  background:var(--sage-deep);color:#fff;border:none;border-radius:10px;
+  padding:.7rem;cursor:pointer;transition:background .2s;
+}
+.gate-card button:hover{background:var(--ink)}
+.gate-err{color:var(--clay);font-size:.84rem;font-weight:600;min-height:1.2em;margin-top:.6rem}
+
+/* ============ רכיבי טאב החיבור ============ */
+.thesis{
+  background:linear-gradient(135deg,var(--ink),var(--slate));color:#eaf3ef;
+  border-radius:var(--radius);padding:1.5rem 1.7rem;margin-top:.3rem;
+}
+.thesis .lead{font-family:var(--font-display);font-size:1.32rem;font-weight:700;color:#fff;line-height:1.4;margin-bottom:.6rem}
+.thesis p{font-size:.95rem;color:#cfe0da}
+.thesis .key{color:#bfe0d2;font-weight:600}
+
+/* ציר חיבור — כרטיס דו-צדדי */
+.axis{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:1rem;overflow:hidden;box-shadow:0 1px 3px rgba(39,66,77,.05);
+}
+.axis-head{display:flex;align-items:center;gap:.8rem;padding:1rem 1.25rem;background:var(--mist);border-bottom:1px solid var(--line)}
+.axis-num{
+  flex-shrink:0;width:2.1rem;height:2.1rem;border-radius:11px;background:var(--ink);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:800;
+}
+.axis-head h4{font-family:var(--font-display);font-size:1.18rem;color:var(--ink);font-weight:700;line-height:1.25}
+.axis-head .tagline{font-size:.78rem;color:var(--muted);font-weight:500}
+.axis-grid{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.axis-cell{padding:1rem 1.25rem}
+.axis-cell.patient{background:#fff}
+.axis-cell.mech{background:var(--mist);border-right:1px solid var(--line)}
+.axis-cell .cap{font-size:.7rem;letter-spacing:.1em;font-weight:700;text-transform:uppercase;margin-bottom:.45rem;display:flex;align-items:center;gap:.35rem}
+.axis-cell.patient .cap{color:var(--clay)}
+.axis-cell.mech .cap{color:var(--sage-deep)}
+.axis-cell p{font-size:.9rem;line-height:1.6}
+.axis-cell ul{list-style:none;margin-top:.35rem}
+.axis-cell li{font-size:.87rem;position:relative;padding-right:1rem;margin-bottom:.35rem;line-height:1.5}
+.axis-cell li::before{content:"";position:absolute;right:0;top:.6em;width:6px;height:6px;border-radius:50%}
+.axis-cell.patient li::before{background:var(--clay)}
+.axis-cell.mech li::before{background:var(--sage)}
+.axis-quote{
+  background:var(--mist);border-radius:0;padding:.7rem 1.25rem;
+  font-family:var(--font-display);font-size:.96rem;color:var(--ink);border-top:1px dashed var(--line);
+}
+.axis-quote span{font-family:var(--font-body);font-size:.74rem;color:var(--muted);font-weight:600;margin-right:.4rem}
+.axis-how{padding:.85rem 1.25rem;background:var(--clay-soft);font-size:.88rem;color:#6a4a33}
+.axis-how b{color:var(--clay)}
+
+/* טבלת שלוש הסוגיות */
+.issues{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:.4rem}
+.issue{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;box-shadow:0 1px 3px rgba(39,66,77,.05)}
+.issue .ic{width:2.3rem;height:2.3rem;border-radius:11px;background:var(--mist);display:grid;place-items:center;font-size:1.2rem;margin-bottom:.55rem}
+.issue h5{font-size:1.02rem;color:var(--ink);margin-bottom:.35rem}
+.issue p{font-size:.86rem;line-height:1.55}
+.issue .via{margin-top:.55rem;padding-top:.5rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--sage-deep);font-weight:600}
+
+/* How / obstacle two-column */
+.howgrid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:.4rem}
+.howcard{border-radius:var(--radius);padding:1.15rem 1.25rem}
+.howcard.lever{background:var(--mist);border:1px solid var(--mist-2)}
+.howcard.risk{background:var(--clay-soft);border:1px solid #ecd6c5}
+.howcard h5{font-size:1.02rem;margin-bottom:.6rem;display:flex;align-items:center;gap:.45rem}
+.howcard.lever h5{color:var(--sage-deep)}
+.howcard.risk h5{color:var(--clay)}
+.howcard ul{list-style:none}
+.howcard li{font-size:.87rem;position:relative;padding-right:1.05rem;margin-bottom:.5rem;line-height:1.5}
+.howcard li::before{content:"";position:absolute;right:0;top:.55em;width:6px;height:6px;border-radius:50%}
+.howcard.lever li::before{background:var(--sage)}
+.howcard.risk li::before{background:var(--clay)}
+.howcard li b{color:var(--ink)}
+
+/* scope: in / out */
+.scope{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:.4rem}
+.scope .col{border-radius:var(--radius);padding:1.1rem 1.25rem}
+.scope .inn{background:var(--mist);border:1px solid var(--mist-2)}
+.scope .out{background:#f4f0ec;border:1px solid #e6dccf}
+.scope h5{font-size:.98rem;margin-bottom:.5rem;display:flex;align-items:center;gap:.4rem}
+.scope .inn h5{color:var(--sage-deep)}
+.scope .out h5{color:#9a6a45}
+.scope ul{list-style:none}
+.scope li{font-size:.87rem;position:relative;padding-right:1rem;margin-bottom:.4rem;line-height:1.5}
+.scope li::before{content:"";position:absolute;right:0;top:.55em;width:6px;height:6px;border-radius:50%}
+.scope .inn li::before{background:var(--sage)}
+.scope .out li::before{background:#bfa07e}
+
+/* ====== רספונסיביות מלאה — מובייל עד מסכי ענק ====== */
+
+/* מובייל / טאבלט צר: עמודה אחת */
+@media (max-width:860px){
+  .shell{grid-template-columns:1fr}
+  .sidebar{position:relative;height:auto;padding-bottom:1.4rem}
+  .spine{display:none}
+  .nav-title,.side-actions{display:none}
+  .main{padding:1.6rem 1.1rem 4rem}
+  .grid.c2,.grid.c3,.synth-grid{grid-template-columns:1fr}
+  .mode-compare,.mech,.pillars,.reframe,.label-row,.screen-grid{grid-template-columns:1fr}
+  .axis-grid,.issues,.howgrid,.scope{grid-template-columns:1fr}
+  .axis-cell.mech{border-right:none;border-top:1px solid var(--line)}
+  .reframe{display:grid}
+  .reframe .mid{transform:rotate(90deg)}
+  .qbank{columns:1}
+  .page-head h2{font-size:1.7rem}
+}
+
+/* טאבלט רחב: סרגל צד צר יותר, גריד-3 יורד ל-2 */
+@media (min-width:861px) and (max-width:1180px){
+  .shell{grid-template-columns:248px 1fr}
+  .mech,.pillars,.issues{grid-template-columns:1fr 1fr}
+}
+
+/* מסך גדול: מנצלים את הרוחב — סרגל רחב יותר ותוכן רחב יותר */
+@media (min-width:1500px){
+  .shell{grid-template-columns:340px 1fr}
+  .pane{max-width:1240px}
+  .page-head h2{font-size:2.6rem}
+  .sidebar{padding:2.4rem 1.9rem 2.8rem}
+}
+
+/* מסך ענק / 4K: עוד יותר רוחב, וגבול עליון נדיב */
+@media (min-width:1900px){
+  .shell{grid-template-columns:380px 1fr}
+  .pane{max-width:1480px}
+  .main{padding-top:3.2rem}
+  .page-head h2{font-size:2.9rem}
+  .issues{grid-template-columns:repeat(3,1fr)}
+}
+
+/* ============ איורי AI · באנרים מצוירים ============ */
+.tab-banner{
+  width:100%;border-radius:var(--radius);overflow:hidden;
+  margin-bottom:1.9rem;line-height:0;background:var(--ink);
+  box-shadow:0 14px 36px rgba(39,66,77,.16);
+  border:1px solid rgba(255,255,255,.06);
+  position:relative;
+}
+.tab-banner svg{width:100%;height:auto;display:block}
+.tab-banner .banner-kicker{
+  position:absolute;inset-inline-start:clamp(1.1rem,3vw,2.2rem);bottom:clamp(.9rem,2.4vw,1.5rem);
+  color:#eaf3ef;font-family:var(--font-display);font-weight:700;
+  font-size:clamp(1.05rem,2.4vw,1.7rem);line-height:1.2;
+  text-shadow:0 2px 14px rgba(0,0,0,.35);pointer-events:none;letter-spacing:.01em;
+}
+.tab-banner .banner-kicker small{
+  display:block;font-family:var(--font-body);font-weight:500;
+  font-size:clamp(.66rem,1.3vw,.82rem);letter-spacing:.14em;
+  color:var(--sage);text-transform:uppercase;margin-bottom:.25rem;opacity:.95;
+}
+@media (max-width:860px){ .tab-banner{margin-bottom:1.3rem} }
+@keyframes breathe{0%,100%{transform:scale(1);opacity:.55}50%{transform:scale(1.06);opacity:.85}}
+.tab-banner .breathe{transform-box:fill-box;transform-origin:center;animation:breathe 7s ease-in-out infinite}
+.tab-banner .breathe.b2{animation-duration:9s;animation-delay:-2s}
+.tab-banner .breathe.b3{animation-duration:11s;animation-delay:-4s}
+@media (prefers-reduced-motion: reduce){ .tab-banner .breathe{animation:none} }
+
+/* איור בשער הסיסמה */
+.gate-art{width:108px;height:108px;margin:0 auto .7rem;display:block}
+
+</style>
+</head>
+<body>
+
+<audio id="bg-music" src="Boney M. - Daddy Cool (Sopot Festival 1979).mp3" loop preload="auto"></audio>
+
+<div id="gate">
+  <div class="gate-card">
+    <svg class="gate-art" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="איור — תיק חסוי">
+      <defs>
+        <radialGradient id="gA" cx="50%" cy="42%" r="60%">
+          <stop offset="0" stop-color="#84B59F"/><stop offset="1" stop-color="#50808E"/>
+        </radialGradient>
+      </defs>
+      <circle cx="60" cy="60" r="52" fill="none" stroke="#84B59F" stroke-width="1.2" opacity=".30"/>
+      <circle cx="60" cy="60" r="40" fill="none" stroke="#84B59F" stroke-width="1.4" opacity=".50"/>
+      <circle cx="60" cy="60" r="30" fill="url(#gA)" opacity=".16"/>
+      <g transform="translate(60 58)">
+        <rect x="-15" y="-2" width="30" height="24" rx="6" fill="url(#gA)"/>
+        <path d="M-9,-2 v-6 a9,9 0 0 1 18,0 v6" fill="none" stroke="#50808E" stroke-width="3.4" stroke-linecap="round"/>
+        <circle cx="0" cy="8" r="3.4" fill="#fbfdfc"/>
+        <rect x="-1.6" y="9" width="3.2" height="7" rx="1.6" fill="#fbfdfc"/>
+      </g>
+    </svg>
+    <span class="eyebrow">תיק מקרה · גישה מוגבלת</span>
+    <h1>דורון — מסמך עבודה לקבוצה</h1>
+    <p>הזינו את הסיסמה כדי לצפות בתיק.</p>
+    <input type="password" id="gate-input" placeholder="סיסמה" autocomplete="off" aria-label="סיסמה" onkeydown="if(event.key==='Enter')checkPass()">
+    <button onclick="checkPass()">כניסה</button>
+    <div class="gate-err" id="gate-err" role="alert"></div>
+  </div>
+</div>
+<div class="shell">
+
+<aside class="sidebar">
+  <div class="brand">
+    <span class="eyebrow">תיק מקרה · פרקטיקום</span>
+    <h1>דורון, 54</h1>
+    <div class="sub">סיכום קליני מאוחד · אינטייק (פגישות 1–3) + פגישות 4–5</div>
+    <span class="pseudo-badge">שם בדוי — מסמך עבודה פנימי לקבוצה</span>
+    <div class="authors">
+      <span class="lbl">צוות</span>
+      <div class="names">
+        <span class="nm">יניב</span>
+        <span class="nm">אבי</span>
+        <span class="nm">אסף (The Daddy)</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="tabs" role="tablist">
+    <button class="tab-btn active" id="btn-full" role="tab" aria-selected="true" onclick="switchTab('full')">סיכום מלא</button>
+    <button class="tab-btn" id="btn-brief" role="tab" aria-selected="false" onclick="switchTab('brief')">תמצית</button>
+    <button class="tab-btn" id="btn-mbct" role="tab" aria-selected="false" onclick="switchTab('mbct')">פרוטוקול MBCT</button>
+    <button class="tab-btn" id="btn-match" role="tab" aria-selected="false" onclick="switchTab('match')">החיבור · The Match</button>
+  </div>
+
+  <nav class="nav-pane visible" id="nav-full">
+    <div class="nav-title">ציר הפגישות</div>
+    <div class="spine">
+      <div class="node">
+        <a class="node-label" href="#intake">שלב האינטייק</a>
+        <span class="node-meta">פגישות 1–3</span>
+        <ul>
+          <li><a href="#s-referral">סיבת הפנייה והמוקדים</a></li>
+          <li><a href="#s-background">רקע, כוחות ומנגנונים</a></li>
+          <li><a href="#s-dynamic">המשגה דינמית</a></li>
+        </ul>
+      </div>
+      <div class="node">
+        <a class="node-label" href="#session4">פגישה רביעית</a>
+        <span class="node-meta">ראשונה אחרי האינטייק</span>
+        <ul>
+          <li><a href="#s-mirror">שיקוף מוקדי האינטייק</a></li>
+          <li><a href="#s-medical">החשיפה הרפואית והתקף החרדה</a></li>
+          <li><a href="#s-maya4">מאיה וההקשר לילדות</a></li>
+          <li><a href="#s-mediation">תובנות מהגישור ומההוראה</a></li>
+          <li><a href="#s-career">זהות מקצועית ומשמעות</a></li>
+        </ul>
+      </div>
+      <div class="node">
+        <a class="node-label" href="#session5">פגישה חמישית</a>
+        <span class="node-meta">המפגש האחרון שתועד</span>
+        <ul>
+          <li><a href="#s-accident">תאונה, סטרס ורעידות</a></li>
+          <li><a href="#s-heights">פחד גבהים ומודל החשיפה</a></li>
+          <li><a href="#s-privilege">"הפריבילגיה להרגיש" והמטוטלת</a></li>
+          <li><a href="#s-national">הממד הלאומי והפוליטי</a></li>
+          <li><a href="#s-school">משבר בתי הספר של מאיה</a></li>
+          <li><a href="#s-vape">בדיקת גבולות: אירוע העישון</a></li>
+        </ul>
+      </div>
+      <div class="node">
+        <a class="node-label" href="#synth">סיכום אינטגרטיבי</a>
+        <span class="node-meta">תמונה כוללת</span>
+      </div>
+    </div>
+  </nav>
+
+  <nav class="nav-pane" id="nav-brief">
+    <div class="nav-title">תמצית הפרופיל</div>
+    <div class="spine">
+      <div class="node">
+        <a class="node-label" href="#b-id">כרטיס זיהוי</a>
+        <ul>
+          <li><a href="#b-id">פרטים · פנייה · אבחנה</a></li>
+          <li><a href="#b-soma">ביטויים סומטיים</a></li>
+          <li><a href="#b-strengths">כוחות ומשאבים</a></li>
+        </ul>
+      </div>
+      <div class="node">
+        <a class="node-label" href="#b-themes">תמות מרכזיות</a>
+        <span class="node-meta">חמש תמות לטיפול</span>
+      </div>
+      <div class="node">
+        <a class="node-label" href="#b-pivot">נקודת הציר</a>
+      </div>
+    </div>
+  </nav>
+
+  <nav class="nav-pane" id="nav-mbct">
+    <div class="nav-title">מבנה הסקירה</div>
+    <div class="spine">
+      <div class="node">
+        <a class="node-label" href="#m-def">מהו MBCT</a>
+        <span class="node-meta">הגדרה ועקרונות</span>
+        <ul>
+          <li><a href="#m-def">ההגדרה התפעולית · Bishop</a></li>
+          <li><a href="#m-pillars">שלוש עמודות העמדה</a></li>
+          <li><a href="#m-modes">מצב עשייה מול מצב הוויה</a></li>
+        </ul>
+      </div>
+      <div class="node">
+        <a class="node-label" href="#m-mech">מנגנוני השינוי</a>
+        <span class="node-meta">למה זה עובד</span>
+        <ul>
+          <li><a href="#m-mech">שלושת המנגנונים</a></li>
+          <li><a href="#m-relapse">השערת ההפעלה הדיפרנציאלית</a></li>
+        </ul>
+      </div>
+      <div class="node">
+        <a class="node-label" href="#m-tools">הכלים הקליניים</a>
+        <span class="node-meta">הפרוטוקול בפועל</span>
+        <ul>
+          <li><a href="#m-tools">חמשת הכלים</a></li>
+          <li><a href="#m-inquiry">Inquiry — עיבוד החוויה</a></li>
+        </ul>
+      </div>
+      <div class="node">
+        <a class="node-label" href="#m-obstacles">מכשולים והתוויות</a>
+        <span class="node-meta">זהירות והתאמה</span>
+        <ul>
+          <li><a href="#m-obstacles">התנגדות ואינטלקטואליזציה</a></li>
+          <li><a href="#m-trauma">חרדה סומטית וטראומה</a></li>
+          <li><a href="#m-screen">קריטריוני סינון</a></li>
+        </ul>
+      </div>
+      <div class="node">
+        <a class="node-label" href="#m-refs">מקורות</a>
+      </div>
+    </div>
+  </nav>
+
+  <nav class="nav-pane" id="nav-match">
+    <div class="nav-title">מפת החיבור</div>
+    <div class="spine">
+      <div class="node">
+        <a class="node-label" href="#x-thesis">התזה המרכזית</a>
+        <span class="node-meta">למה דווקא מיינדפולנס</span>
+      </div>
+      <div class="node">
+        <a class="node-label" href="#x-axes">ארבעת צירי החיבור</a>
+        <span class="node-meta">סוגיה ← מנגנון</span>
+        <ul>
+          <li><a href="#x-axis1">1 · תגובתיות ו"טפלון"</a></li>
+          <li><a href="#x-axis2">2 · ניתוק והפריבילגיה להרגיש</a></li>
+          <li><a href="#x-axis3">3 · חרדה וסטרס סומטי</a></li>
+          <li><a href="#x-axis4">4 · "אדם חזק" כמצב עשייה</a></li>
+        </ul>
+      </div>
+      <div class="node">
+        <a class="node-label" href="#x-issues">החיבור לשלוש הסוגיות</a>
+        <span class="node-meta">בינאישי · זוגיות · מאיה</span>
+      </div>
+      <div class="node">
+        <a class="node-label" href="#x-how">איך זה מועבר — והקשיים</a>
+        <span class="node-meta">מנוף ומכשול</span>
+      </div>
+      <div class="node">
+        <a class="node-label" href="#x-scope">גבולות המיקוד</a>
+        <span class="node-meta">מה כן ומה לא</span>
+      </div>
+    </div>
+  </nav>
+
+  <div class="side-actions">
+    <button onclick="toggleAll(true)">פתיחת הכל</button>
+    <button onclick="toggleAll(false)">סגירת הכל</button>
+    <button id="music-btn" onclick="toggleMusic()" title="עצור/נגן מוזיקה">🔊 עצור שיר</button>
+  </div>
+</aside>
+
+<main class="main">
+
+<section class="pane visible" id="pane-full">
+  <div class="tab-banner">
+    <svg viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="איור — תמונה קלינית כוללת, עומק ושכבות">
+      <defs>
+        <linearGradient id="f-bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#27424d"/><stop offset=".55" stop-color="#34525f"/><stop offset="1" stop-color="#3d5a66"/>
+        </linearGradient>
+        <radialGradient id="f-sun" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#e8d4a0" stop-opacity=".95"/>
+          <stop offset=".45" stop-color="#b98a2f" stop-opacity=".55"/>
+          <stop offset="1" stop-color="#b98a2f" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="1200" height="220" fill="url(#f-bg)"/>
+      <circle cx="930" cy="78" r="150" fill="url(#f-sun)" class="breathe b2"/>
+      <circle cx="930" cy="80" r="30" fill="#ecdcb4" opacity=".9"/>
+      <g fill="none" stroke="#cbe0d6" opacity=".22" stroke-width="1.3">
+        <circle cx="930" cy="80" r="62"/><circle cx="930" cy="80" r="92"/><circle cx="930" cy="80" r="122"/>
+      </g>
+      <path d="M0,150 C220,108 380,158 600,140 C820,122 980,160 1200,134 L1200,220 L0,220 Z" fill="#50808E" opacity=".5"/>
+      <path d="M0,170 C210,142 420,182 640,162 C860,144 1010,180 1200,158 L1200,220 L0,220 Z" fill="#84B59F" opacity=".42"/>
+      <path d="M0,190 C260,176 460,200 700,186 C920,174 1060,198 1200,184 L1200,220 L0,220 Z" fill="#5d9180" opacity=".7"/>
+      <g fill="#cbe0d6"><circle cx="170" cy="70" r="3" opacity=".7"/><circle cx="300" cy="48" r="2.2" opacity=".5"/><circle cx="430" cy="92" r="2.6" opacity=".6"/><circle cx="560" cy="56" r="2" opacity=".45"/></g>
+    </svg>
+    <span class="banner-kicker"><small>תיק מקרה · דורון, 54</small>סיכום קליני מאוחד</span>
+  </div>
+  <div class="page-head">
+    <span class="crumb">סיכום מלא · כל החומר הקליני</span>
+    <h2>תמונה קלינית עשירה של מטופל בתפקוד גבוה</h2>
+    <p>דוח מקיף ומובנה המשרטט מטופל בעל רמת תפקוד גבוהה, לצד מורכבויות רגשיות ובינאישיות מוגדרות היטב. המסמך מאחד את מוקדי שלושת מפגשי האינטייק ואת התכנים שעלו בשתי הפגישות הטיפוליות שאחריהם.</p>
+    <div class="chips">
+      <span class="chip">גבר, <strong>54</strong> · גרוש</span>
+      <span class="chip">אב למאיה, <strong>14</strong> · משמורת משותפת</span>
+      <span class="chip">הוראה מחליפה · גישור · מילואים</span>
+      <span class="chip">ללא ממצא נוירולוגי · מיוחס למתח</span>
+    </div>
+  </div>
+
+  <div class="chapter" id="intake">
+    <div class="chapter-head"><span class="session-tag intake">אינטייק · פגישות 1–3</span><h3>מוקדי שלושת מפגשי האינטייק</h3></div>
+
+    <details class="acc" open id="s-referral">
+      <summary><span class="twist">‹</span>סיבת הפנייה והמוקדים הטיפוליים</summary>
+      <div class="acc-body">
+        <ul class="clean">
+          <li><b>הטריגר המיידי:</b> הפצרתה של בתו, מאיה (בת 14), בעקבות משבר וחלל שנוצר בקשר ביניהם לאחר ויכוח בטיול משפחתי בקיץ האחרון.</li>
+          <li><b>המוקד הבינאישי:</b> קושי במציאת עמדה מאוזנת באינטראקציות — תנועה מטלטלת בין חוסר נחרצות והצבת גבולות לבין תגובות שנתפסות בסביבתו כתוקפניות או אגרסיביות מדי.</li>
+          <li><b>המוקד הזוגי:</b> בחינת מקומו על הרצף שבין תלות זוגית מוחלטת לבין עמדת "זאב בודד", כשהוא נמצא רוב הזמן לבד מאז גירושיו לפני כ-13 שנים.</li>
+          <li><b>הקשר עם הבת:</b> התמודדות עם הריחוק הפיזי והרגשי ממאיה (שאינה לנה בביתו מאז המשבר) והרצון העמוק לשקם את מערכת היחסים עמה.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="acc" id="s-background">
+      <summary><span class="twist">‹</span>רקע משמעותי, כוחות ומנגנונים</summary>
+      <div class="acc-body">
+        <ul class="clean">
+          <li><b>היסטוריית חיים ומעברים:</b> מעברים תכופים בין מדינות בילדות (איטליה וארה"ב), התמודדות ארוכת שנים עם תסמיני קשב וריכוז שפוצו על ידי אסטרטגיות למידה עצמאיות, וחוויות מעשירות כמו לימודי יין באירלנד.</li>
+          <li><b>תעסוקה ומשברים:</b> קריירה ניהולית כמנהל פרויקטים, שהסתיימה לאחרונה בפיטורים לאחר עימות ישיר שפתח מול המנהל שלו. כיום מתפרנס מהוראה מחליפה, גישור — המהווה עבורו תיקון למאבק הגירושים הכואב שעבר — ומילואים.</li>
+          <li><b>חשיפה למצבי דחק (המלחמה):</b> התנדבות ממושכת בחמ"ל כוחות לוחמים מאז ה-7 באוקטובר, הכוללת חשיפה למראות קשים ומתח רב, שהתבטאה בהמשך בקשיי שליפה מהזיכרון — שנמצאו תקינים מבחינה נוירולוגית ומיוחסים למתח.</li>
+          <li><b>עמדה כלפי הטיפול:</b> מוטיבציה גבוהה, אך תחת מסגור של "ייעוץ מקצועי" ולא מתוך חוויית מצוקה אקוטית; לצד נטייה להתרחק מרגש שלילי כדי לתחזק תדמית חזקה.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="acc" id="s-dynamic">
+      <summary><span class="twist">‹</span>המשגה דינמית</summary>
+      <div class="acc-body">
+        <ul class="clean">
+          <li><b>מבנה האישיות:</b> ארגון אישיות נוירוטי ברמת תפקוד גבוהה, עם קווי אישיות נרקיסיסטיים הבאים לידי ביטוי בצורך בשליטה, שימור תדמית של אדם חזק, ורגישות גבוהה לפגיעה בערך העצמי או לחוויות של הקטנה וחולשה.</li>
+          <li><b>הקונפליקט והחרדה המרכזיים:</b> צורך עמוק בקרבה ובאהבה (הבולט במיוחד מול בתו) אל מול פחד מתלות, דחייה ואובדן שליטה. החרדה המרכזית: אובדן אהבת אובייקט, לצד אשמה.</li>
+          <li><b>מנגנוני הגנה:</b> שימוש רב באינטלקטואליזציה, רציונליזציה וניתוק רגשי — המגנים על המערכת הנפשית ומאפשרים תפקוד מלא, אך מייצרים "סדקים" ומחירים רגשיים לאורך זמן.</li>
+        </ul>
+        <div class="clin"><b>הערה טרנספרנציאלית:</b> הדינמיקה כבר משתחזרת בחדר — דורון מנסה להתוות את גבולות הטיפול, להרשים את המטפל ולהפעיל אצלו התפעלות, כדי להגן על האזור הנרקיסיסטי הפגיע.</div>
+      </div>
+    </details>
+  </div>
+
+  <div class="chapter" id="session4">
+    <div class="chapter-head"><span class="session-tag">פגישה 4</span><h3>המפגש הטיפולי הראשון לאחר האינטייק</h3></div>
+    <p class="chapter-lede">סיכום מפורט של רוח הדברים ועיקרי התכנים שעלו במהלך הפגישה הרביעית.</p>
+
+    <details class="acc" open id="s-mirror">
+      <summary><span class="twist">‹</span>שיקוף מוקדי האינטייק ותגובת המטופל</summary>
+      <div class="acc-body">
+        <p>המטפל הציג בפני המטופל שיקוף של התנועה הפנימית שבלטה לאורך מפגשי האינטייק:</p>
+        <div class="sub">
+          <h5>הצד בעל העוצמה והכוח</h5>
+          <p>יכולת גבוהה לעמוד על שלו, להשיג דברים ולהציב גבולות נוקשים (כפי שבא לידי ביטוי בעימות מול הבוס בעבר). המטפל ציין כי לעיתים השהות במקום החזק והשולט מלווה בחשש פנימי שמא הגבולות יהיו נוקשים מדי וייתפסו כתוקפנות ואגרסיביות.</p>
+        </div>
+        <div class="sub">
+          <h5>הצד המאפשר והוותרן</h5>
+          <p>מנגד, קיימת עמדה שבה המטופל מתקשה להציב גבולות, חווה ספק עצמי, מרגיש חלש יותר — וחש פחד מהמקום הזה.</p>
+        </div>
+        <div class="sub">
+          <h5>מטרת הטיפול שהוגדרה: ויסות ואסרטיביות</h5>
+          <p>מציאת נקודת איזון גמישה, מבלי להרגיש שהוא נאלץ לבחור בין תוקפנות לבין חולשה וויתור.</p>
+        </div>
+        <div class="sub">
+          <h5>תגובת המטופל</h5>
+          <p>הסכים עם השיקוף באופן מלא, וציין כי עצם המודעות עוזרת לו לשים לב מתי הוא "מחליק" לעמדות הללו שוב. הוסיף כי עבודתו כמגשר וכמורה מחליף מעניקה לו רפלקסיה עצומה, ומאפשרת לו לראות כיצד התנהגויות מורכבות של מבוגרים דומות במהותן להתנהגויות של ילדים — רק בשלב התפתחותי אחר.</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="acc" id="s-medical">
+      <summary><span class="twist">‹</span>החשיפה הרפואית: חרדה בריאותית והתקף חרדה</summary>
+      <div class="acc-body">
+        <p>המטופל שיתף באירוע דרמטי ומטלטל מהשבועות האחרונים, שאותו בחר שלא לחשוף במהלך האינטייק כיוון שהיה שרוי בהמתנה מתוחה לתוצאות:</p>
+        <div class="sub">
+          <h5>הפנייה הרפואית</h5>
+          <p>בעקבות תלונות על קשיי שליפה מהזיכרון ורעד קל בידיים (שבו הבחינו גם תלמידיו), פנה לסדרת בדיקות אצל נוירולוגית; חשדו הראשוני היה שמדובר בנזקי קורונה. רופא המשפחה פטר זאת קודם לכן כעניין של טונוס שרירים, עודף קפאין או חוסר שינה.</p>
+        </div>
+        <div class="sub">
+          <h5>האבחנה המפחידה</h5>
+          <p>בבדיקה הנוירולוגית המקיפה ציינה הרופאה שהיא מעוניינת לבצע בדיקות כדי לשלול תסמונת ממשפחת ה<b>פרקינסוניזם</b>. המילה "פרקינסון" זעזעה אותו לחלוטין ועוררה חרדה עמוקה מפני מחלה כרונית וסבל מתמשך בגילו (בקושי בן 55).</p>
+        </div>
+        <div class="sub">
+          <h5>התקף החרדה במהלך הבדיקה</h5>
+          <p>הופנה לשבע בדיקות שונות — כולל EMG, בדיקת מאמץ ודופלר צווארי — כשבדיקת השיא הייתה מיפוי מוח. במהלך הבדיקה, כשהוזרק חומר הניגוד, נוצר כשל טכני ("גייזר" של החומר מהווריד) והוא החל לחוש ברע באופן קיצוני: כאב עז בחזה ויובש איום בפה, בעוד הטכנאי צועק עליו שהוא שוקע ואסור לו להירדם. בדיעבד, חברותיו הרופאות הסבירו לו כי מדובר היה בהתקף חרדה קלאסי ועוצמתי, שנבע מהפחד העמוק מתוצאת הבדיקה — ולא מההליך עצמו.</p>
+        </div>
+        <div class="sub">
+          <h5>ההקלה והקשר למתח</h5>
+          <p>תוצאות הפענוח הגיעו ימים ספורים לפני המפגש ונמצאו תקינות לחלוטין — "סלע ירד מהלב". הנוירולוגית העריכה שמדובר בתוצר של סטרס ומתח גבוה. המטופל חיבר זאת ישירות לשירות המילואים הממושך בחמ"ל מאז ה-7 באוקטובר: אף שאינו לוחם בשטח ואינו בסכנה פיזית, הישיבה היומיומית מול מסכים, צפייה ישירה בסרטוני הזוועות ומעקב בזמן אמת אחר פצועים והרוגים של כוחותינו ייצרו מתח עצום שחלחל לגוף מבלי שהיה מודע אליו.</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="acc" id="s-maya4">
+      <summary><span class="twist">‹</span>מערכת היחסים עם מאיה וההקשר לילדותו</summary>
+      <div class="acc-body">
+        <div class="sub">
+          <h5>הקשר הסימביוטי</h5>
+          <p>המטופל זיהה קשר ישיר בין רמות הסטרס שלו לבין מערכת היחסים המתוחה עם מאיה. הודה כי מול בני משפחה קרובים אנו נוטים להרפות מהוויסות, להתנהג אליהם כמובן מאליו ולהוציא עליהם את הנוקשות והעקשנות. סביבתו הקרובה (אחותו והוריו) מרבה להעיר לו שהוא נתפס נוקשה או קיצוני בהרבה מכפי שהתכוון.</p>
+        </div>
+        <div class="sub">
+          <h5>הפריצה ביחסים עם מאיה</h5>
+          <p>ימים ספורים לפני המפגש קיימה עמו מאיה שיחה טלפונית שבה ניסתה "לתרץ" מדוע שובצה בהקבצה ב' במתמטיקה ולא בהקבצה א'. המטופל עצר אותה והבהיר:</p>
+        </div>
+        <div class="quote">"לא באמת חשוב לי אם תהיי באלף או לא. היה לי חשוב שתיכנסי לשם בשנה שעברה רק כדי שתהיה לך חוויית הצלחה — כי נורא כאב לי כשאמרת שאת לא מספיק חכמה או שלא תצליחי."<span class="who">דורון, בשיחה עם מאיה (כפי ששוחזרה בפגישה)</span></div>
+        <p>הוא הסביר לה שציונים או תיוגים אינם מגדירים אותה, ושערכּה בעיניו אינו תלוי בהישגים. מאיה הופתעה לטובה באופן עמוק מהמסר שביטא אמונה מלאה בה, ללא תנאים — ובעקבות השיחה אף הפתיעה אותו וביקשה לבוא איתו למחרת לארוחת חג אצל אמו (הוריו פרודים וחיים בנפרד).</p>
+        <div class="sub">
+          <h5>החיבור לילדותו והפרעת הקשב</h5>
+          <p>המטופל חיבר את הדחף "לדחוף" את מאיה להישגים לחוויות הילדות הכואבות שלו: כילד עם הפרעת קשב לא מאובחנת, מערכת החינוך "הסלילה" אותו כלפי מטה. הוריו, מתוך רצון לא להפעיל לחץ, לא דרשו ממנו רבות — דבר שחווה אז כמעליב ומאכזב, כאילו פשוט לא האמינו שהוא מספיק חכם או מסוגל ללמוד. הוא הבין שהוא משליך את החוויה הזו על מאיה, ומנסה בכל כוחו להעניק לה את חוויית האמונה והמסוגלות שנמנעה ממנו.</p>
+        </div>
+        <div class="sub">
+          <h5>ההשלכה על עבודתו כמורה</h5>
+          <p>הוא משתמש ברקע שלו כילד "מופרע" או "בעייתי", שלא היה מסוגל לשבת 45 דקות בשיעור, כדי לגלות רגישות יוצאת דופן כלפי תלמידיו: מגן בקשיחות על תלמידים שמתקשים או זקוקים להסבר חוזר, ואוסר על שאר הכיתה להקניט אותם.</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="acc" id="s-mediation">
+      <summary><span class="twist">‹</span>תובנות מעולם הגישור וההוראה</summary>
+      <div class="acc-body">
+        <div class="quote">"אנשים כועסים הם אנשים פגועים."<span class="who">תובנה שהביא מניסיונו כמגשר</span></div>
+        <ul class="clean">
+          <li><b>ההבנה מאחורי הכעס:</b> לגברים רבים קל ונוח יותר להחזיק בעמדה "גברית" של כעס, מאשר להודות שהם נעלבו, פגועים או חשים חסרי אונים.</li>
+          <li><b>תסכולים לא-מודעים:</b> בתהליכי גישור (וגם מול בתו) אנשים חווים תסכול וכעס מבלי שיוכלו להגדיר דקלרטיבית מה חסר להם או מה מציק בדינמיקה הפנימית — כמו הצורך הלא-מודע לשמוע התנצלות פשוטה כדי להירגע.</li>
+          <li><b>הפחתת ההלקאה העצמית:</b> ההבנות הללו מסייעות לו להיות פחות שיפוטי כלפי אחרים, והוא מנסה ללמוד להחיל זאת גם על עצמו: רצון עמוק להפחית את ההלקאה העצמית והעיסוק החזרתי בחרטות על טעויות העבר ועל התנהגויות "מביכות וטיפשיות" משלבים מוקדמים בחייו.</li>
+        </ul>
+        <div class="sub">
+          <h5>מרחב ה"גראונדינג"</h5>
+          <p>מאז מותה של הכלבה המשפחתית — שגידל עוד בתקופת נישואיו ושמתה לא מזמן — הוא קבר אותה באזור חקלאי ומבודד (במטע זיתים בקצה המושב). הוא גילה שהנסיעה לשם והשהות במקום, המאופיינת בשקט מוחלט של טבע, ציוץ ציפורים ואוויר נקי, מהווה עבורו מרחב "גראונדינג" מטורף ומפלט חיוני, שבו הגוף והנפש יכולים להירגע, להפסיק "לתפקד" תחת עומס ולשחרר את חוויות האשמה והאבל.</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="acc" id="s-career">
+      <summary><span class="twist">‹</span>זהות מקצועית, משמעות וחיפוש עבודה</summary>
+      <div class="acc-body">
+        <ul class="clean">
+          <li><b>הצורך בערך ומשמעות:</b> לאורך המפגש בלט הצורך המרכזי להרגיש נחוץ, בעל ערך ומשמעותי. זו הסיבה להתעקשותו להמשיך להתנדב לשירות מילואים ארוך ותובעני בגילו — השותפות במרכז האש והמודיעין של פיקוד מרכז מעניקה לו תחושת חיוניות וסיפוק אדירה. הוא השווה זאת לזרעים ארוכי-טווח ששתל בעבר בתפקידו במשרד לפיתוח הנגב והגליל.</li>
+          <li><b>משבר התעסוקה הנוכחי:</b> מאז שפוטר לפני כשנתיים הוא נמצא בתהליכי ראיונות מתמידים בכמה מקומות (באחד מהם בשלב מתקדם מאוד), אך חווה קושי רב למצוא תפקיד ניהולי מסודר ומתאים.</li>
+          <li><b>התפרנסות זמנית:</b> כיום מתפרנס מתגמולי המילואים ומהוראה מחליפה שלוש פעמים בשבוע. למרות רגעי הסיפוק — השכר אינו מספק והוראה אינה הפרופסיה שבה הוא מעוניין; הוא מסרב בתוקף למסלולים המקוצרים של משרד החינוך לתעודת הוראה או לניהול בתי ספר. רוב עבודת הגישור נעשית בהתנדבות במרכז הגישור (עד כה גישור אחד בתשלום). הוא רואה בגישור כלי בעל אלמנטים טיפוליים ורגישות גבוהה, אך מפריד אותו בבהירות מעולם הפסיכולוגיה הקלינית — אותו הוא מעריך מאוד.</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+
+  <div class="chapter" id="session5">
+    <div class="chapter-head"><span class="session-tag">פגישה 5</span><h3>המפגש האחרון שתועד</h3></div>
+
+    <details class="acc" open id="s-accident">
+      <summary><span class="twist">‹</span>התמודדות גופנית: תאונת דרכים, סטרס והרעידות בידיים</summary>
+      <div class="acc-body">
+        <div class="sub">
+          <h5>אירוע תאונת הדרכים</h5>
+          <p>באותו בוקר, בדרכו חזרה מבית הספר שבו הוא מלמד, היה מעורב בתאונת דרכים קלה בכביש 40 באזור רמלה: נהגת צעירה חתכה את מסלולו והם נאלצו לעצור בצד להחלפת פרטים. הנהגת הייתה נחמדה, ולמקום הגיעה משאית שממנה ירדו שלושה גברים ערבים כדי לסייע לה.</p>
+        </div>
+        <div class="sub">
+          <h5>הופעת הרעד הפיזיולוגי</h5>
+          <p>בשום שלב לא חווה פחד מודע מהאנשים או מהסיטואציה. עם זאת, ברגע שהוציא את רישיון הרכב והחזיק את הדפים כדי לצלם, הבחין שוב ברעידות חזקות בידיו ונאלץ להתאמץ אקטיבית לייצב אותן.</p>
+        </div>
+        <div class="sub">
+          <h5>תובנה פסיכוסומטית</h5>
+          <p>האירוע חיזק את ההבנה שהרעידות אינן נובעות מבעיה אורגנית (כפי שאישרה הנוירולוגית), אלא מהוות תגובה פסיכוסומטית ישירה למצבי מתח, דריכות וסטרס.</p>
+        </div>
+        <div class="clin"><b>התערבות המטפל — מערכת Fight or Flight:</b> הסבר על המנגנון האבולוציוני של הגוף במצבי לחץ, שבהם מערכות מסוימות (כמו מערכת העיכול) מצטמצמות ואחרות נדרכות אוטומטית — מה שיכול להתבטא ברעידות. המטפל קישר זאת למתח המצטבר בחמ"ל ולפחד מתוצאות הבדיקות, והציע כי מטרת העבודה אינה למנוע אירועים מלחיצים (שאינם בשליטתנו), אלא <b>לשנות את מערכת היחסים עם הלחץ</b>: להגביר את הסבילות לתחושות הגופניות ולשנות את הפירוש הקטסטרופלי שהמערכת מעניקה להן.</div>
+      </div>
+    </details>
+
+    <details class="acc" id="s-heights">
+      <summary><span class="twist">‹</span>פחד גבהים, טיפול CBT ומודל החשיפה</summary>
+      <div class="acc-body">
+        <div class="sub">
+          <h5>אפיון פחד הגבהים</h5>
+          <p>המטופל חיבר את תגובת הסטרס הגופנית לפחד הגבהים שלו. לא מדובר בפוביה שגרתית — הוא מסוגל לטוס ואף להטיס מטוסים קלים ללא קושי — אלא בפחד מגבהים קונקרטיים של "אמצע": עמידה במרפסת של בניין גבוה או התכופפות מעבר למעקה במסדרון הקליניקה, שמפעילה מיד רעד מוחשי בידיים. הוא מבין רציונלית שהפחד "טיפשי", אך המערכת הגופנית משתלטת עליו.</p>
+        </div>
+        <div class="sub">
+          <h5>הצגת מודל ה-CBT</h5>
+          <p>המטפל הציג את גישת ה-CBT כשיטה המוכחת והיעילה ביותר לטיפול בפוביות ספציפיות, המבוססת על פרוטוקולים מובנים ויעדים מוגדרים מראש. הכלי המרכזי: <b>חשיפה הדרגתית</b> (Exposure) — המתחילה בדמיון תוך ניטור המחשבות והתחושות, ומטרתה לפתח סבילות וללמד את הגוף והמערכת שהאסון שממנו פוחדים אינו מתרחש בפועל.</p>
+        </div>
+        <div class="sub">
+          <h5>חוויות עבר ומתקני אקסטרים</h5>
+          <p>בעבר, כחלק מרצונו שבתו תחווה הצלחות, דחף אותה לטפס, לשחות ולרכוב על אופניים. כיום הוא חווה פחד ממתקני אקסטרים, ובמיוחד מלחיץ אותו השלב הסטטי שבו מתקנים (כמו גלגל ענק) נעצרים בגובה ומתחילים להתנדנד. אנקדוטה: לפני כשנתיים שכנעה אותו בתו לעלות על מתקן אומגה גבוה מאוד בפארק אתגרי בצפון. במהלך הטיפוס חווה "נשימות לחות" ותחושה שנפח הריאות קטן בצורה קיצונית (מ-2 ליטר ל-200 מיליליטר) — אך לאחר שביצע את הקפיצה מספר פעמים, הצליח להתגבר על הפחד ואף ליהנות. הוא הרגיש מעודד מכך שאינו נמנע מביצוע פעולות ואינו שרוי בתרחישים קטסטרופליים ביומיום.</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="acc" id="s-privilege">
+      <summary><span class="twist">‹</span>מנגנון ההגנה של "חוסר פריבילגיה להרגיש" ואפקט המטוטלת</summary>
+      <div class="acc-body">
+        <div class="sub">
+          <h5>הצורך הסטואי מול תגובתיות</h5>
+          <p>המטופל ביטא רצון להפוך ליותר "סטואי" — פחות תגובתי לסביבה, בעל יכולת קבלה והתבוננות, מבלי לתת לאירועים חיצוניים (תלמידים בכיתה, תאונות) להפעיל את המערכת לסטרס קיצוני.</p>
+        </div>
+        <div class="sub">
+          <h5>תפקוד מלא תחת משבר</h5>
+          <p>תיאר עצמו כאדם חסון מאוד, שלאורך שנים לא החזיק ב"פריבילגיה להתבוסס בתחושות קשות". נזכר במאבק הגירושים המשפטי שניהל במשך 8 שנים, שבו נדרש רק לתפקד ולעמוד איתן, בעוד חבריו תוהים כיצד אינו קורס או הופך אלים. שני שיעורים שלמד מהמאבק: לא להדליק את עצמו מדברים שאינם בשליטתו, ולדעת לתעדף מלחמות ולסנן "רעשים" — תובנות שמשרתות אותו כמנהל וכמגשר (כשהוא עוזר למגושרים להבין שהם נלחמים על קטנוניות ואלפי שקלים במקום על מה שחשוב באמת).</p>
+        </div>
+        <div class="sub">
+          <h5>סדיקת החומה הפנימית ב-7 באוקטובר</h5>
+          <p>הודה שלהפגנת השלווה והחוסן לאורך השנים היה מחיר פנימי כבד. בשביעי באוקטובר הקרקע נשמטה תחת רגליו, והצפייה בסרטוני הזוועות בטלגרם סדקה את ה"חומה הבצורה" והחוסן הפנימי שלו ("אם בארזים נפלה שלהבת").</p>
+        </div>
+        <div class="clin"><b>המשגת המטפל — מחיר הניתוק:</b> החוסן והתפקוד המלא פיתחו מנגנון הגנה של ניתוק מהרגשות השליליים. המנגנון שירת אותו בעבר, אך כיום גובה מחיר ומוביל לתגובתיות-יתר וסטרס גופני, כיוון שהתחושות נדחקות פנימה. ההצעה הטיפולית: להגמיש את הדפוס, להרפות מהמשמר, ולפתח את היכולת לומר <b>"יש לי את הפריבילגיה להרגיש, לקבל ולשהות עם החוויה הלא-נעימה"</b> — מתוך הבנה שהחיים כעת אינם המשך ישיר של המלחמה או של מאבק הגירושים.</div>
+        <div class="sub">
+          <h5>אפקט המטוטלת והרגשנות</h5>
+          <p>המטופל הסכים עם ההמשגה וקישר אותה ל"אפקט מטוטלת" שהוא חווה לאחרונה: ממצב של "קהות חושים" רבת-שנים (אפילו בלוויות), הוא מוצא עצמו כיום הופך לפתע ל"רגשן" מאוד מכל שיר או סרט — כחלק מתנועה פנימית שמנסה לאזן את עצמה לקראת האמצע.</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="acc" id="s-national">
+      <summary><span class="twist">‹</span>הממד הלאומי, הפוליטי והקשרים הבינאישיים</summary>
+      <div class="acc-body">
+        <ul class="clean">
+          <li><b>חוסר השקט הלאומי:</b> שיתף בתחושת חוסר שקט לאומי וגיאופוליטי (ילדים במקלטים בצפון, רחפני נפץ, חוסר משילות), אך מנסה לשמור על פרופורציה דרך ההבנה שחלק מהדברים אינם בשליטתו, ודרך התבוננות באלימות הגואה בעולם כולו (מקרי ירי בבתי ספר בטקסס, אלימות מהגרים באירופה).</li>
+          <li><b>כמעט-ניתוק קשר עם חבר:</b> כמעט ניתק קשר עם חבר קרוב על רקע ויכוח פוליטי. השווה את הזירה הפוליטית לעולם הגישור: פוליטיקה היא עניין רגשי עמוק שנוגע בפירמידת מאסלו, שבו כל צד בטוח שרק הוא רואה נכונה את המצב — בעוד שבפועל הצדדים לרוב אינם רחוקים זה מזה, אלא רק ממסגרים את הדברים אחרת. מסקנתו: עדיף להימנע מוויכוחים ספקולטיביים ומיותרים בשולחנות החג, ואין סיבה לכעוס או לשנוא בגלל דעות פוליטיות.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="acc" id="s-school">
+      <summary><span class="twist">‹</span>משבר בתי הספר של מאיה: זהות, דת ומאבקי משמורת</summary>
+      <div class="acc-body">
+        <div class="sub">
+          <h5>הלחץ לרישום לבית ספר דתי</h5>
+          <p>מוקד קונפליקט מרכזי מול בתו וגרושתו: אמה של מאיה מנסה להשפיע עליה לעבור לבית ספר דתי — לא מתוך מניעים דתיים, אלא מתוך אמונה שמדובר במסגרת ערכית ומוגנת יותר עבור בנות מפני חשיפה מוקדמת למין וסמים. המטופל מתנגד, וסבור שדווקא מסגרות סגורות מייצרות יותר סקרנות ופרובוקציה, ושזה מנוגד לבית החילוני שבו מאיה גדלה.</p>
+        </div>
+        <div class="sub">
+          <h5>משבר הזהות של מאיה</h5>
+          <p>מאיה בגיל ההתבגרות וחווה משבר זהות: החלה לבחון את הנושא הדתי, לשמור שבת פה ושם ולאכול רק כשר (מדליקה נרות שבת עם אמו של המטופל). הוא מכבד זאת בביתו ומפריד עבורה את האוכל, אך מבהיר שהוא ממשיך באורח חייו החילוני.</p>
+        </div>
+        <div class="sub">
+          <h5>ההתפרצות בארוחת החג</h5>
+          <p>כשאסף את מאיה לארוחת החג אצל אמו, הנושא עלה ומאיה הטיחה בו בהתרסה:</p>
+        </div>
+        <div class="quote">"אבא, אתה לא תומך בי בשום דבר שאתה עושה, ובמה שבאמת חשוב לי אתה לא מסכים."<span class="who">מאיה, בארוחת החג</span></div>
+        <p>הוא השיב שהוא פועל מתוך דאגה ואחריות הורית ולא מתוך רצון לשלוט, ושכשתהיה מבוגרת תוכל לקחת אחריות מלאה על החלטותיה. אמו של המטופל התערבה לטובת מאיה ("היא תבחר בסוף מה שהיא רוצה") — דבר שהכעיס אותו מאוד, והוא הבהיר להן בתוקף שמאיה קטינה ואינה יכולה להחליט על דעת עצמה איפה תלמד.</p>
+        <div class="sub">
+          <h5>האינדוקטרינציה והחשש המשפטי</h5>
+          <p>המטופל מאמין שרצונה של מאיה אינו אותנטי, אלא נובע מ"אינדוקטרינציה" והפחדות מצד גרושתו (החולקת עמו משמורת משותפת מאז פסק הדין ב-2020). בעקבות המשבר בקיץ, שופטת משפחה קיבלה החלטה — בלשונו "הזויה ומטומטמת" — המאפשרת למאיה לבחור באיזה בית ללון. לדעתו, מתן כוח כזה לקטין הוא הרסני ומשמש כלי ניגוח בין ההורים. הצהיר שאם הנושא יגיע למאבק משפטי הוא יתנגד לבית הספר הדתי בכל תוקף, כי הוא מרגיש שהוא "מאבד את הילדה", ובמקרה הצורך יערער למחוזי — אך במסגרת ניהול סיכונים לא יילך עם הראש בקיר אם יראה שהילדה באמת מעוניינת בכך.</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="acc" id="s-vape">
+      <summary><span class="twist">‹</span>בדיקת גבולות ופרובוקציות: אירוע העישון והווייפ</summary>
+      <div class="acc-body">
+        <p>המטופל קישר את התנהגותה של מאיה לבדיקת גבולות ופרובוקציות של גיל ההתבגרות. לפני מספר חודשים מצאה אמה של מאיה בתיקה סיגריה אלקטרונית (ווייפ) ועשתה מכך דרמה גדולה — בעוד המטופל בחר לא להגיב באותו זמן, כדי לא להרחיק את מאיה.</p>
+        <div class="sub">
+          <h5>ניסוי העישון המשותף במרפסת</h5>
+          <p>מאיה בחנה אותו ושאלה בצורה "נכלולית":</p>
+        </div>
+        <div class="quote">"אבא, אם אני אקח מסבתא דליה סיגריה ונביא לפה — אנחנו נעשן?"<span class="who">מאיה</span></div>
+        <p>מתוך גישה שאין להפוך את העניין למסתורין שיבוצע במחשכים, הוא זרם איתה: יצאו למרפסת, הוא הדליק את הסיגריה (לאחר שעישן בעבר והפסיק) ומאיה לקחה שתי שאיפות והשתעלה. הוא הסביר לה שזה מגעיל, מסריח וחסר תועלת חברתית, והביע תקווה שלא תעשן — כי זה יפגע בבריאותה ובכושר הגופני שלה. מאיה הודתה לאחר מכן שכבר עישנה כמה פעמים בעבר, והמטופל הרגיש שעמד בהצלחה במבחן הגבולות שהציבה לו.</p>
+      </div>
+    </details>
+  </div>
+
+  <div class="chapter" id="synth">
+    <div class="chapter-head"><span class="session-tag synth">סינתזה</span><h3>סיכום אינטגרטיבי — התמונה הכוללת</h3></div>
+    <p class="chapter-lede">חיבור של כל החומר לכדי תמונה קלינית אחת, כבסיס לדיון הקבוצתי ולשלבי העבודה הבאים.</p>
+
+    <div class="synth-grid">
+      <div class="card">
+        <h4>הציר המארגן</h4>
+        <p style="font-size:.93rem">אדם בתפקוד גבוה שבנה זהות של "אדם חזק" — שליטה, חוסן, תפקוד ללא תנאי — ששירתה אותו במאבק גירושים בן 8 שנים, בקריירה ובחמ"ל. המחיר: <b>הימנעות חווייתית ממוסדת</b> ("אין לי פריבילגיה להרגיש"), שהחלה להיסדק סביב ה-7.10 — והמצוקה מוצאת ביטוי בגוף.</p>
+      </div>
+      <div class="card">
+        <h4>הדפוסים החוזרים</h4>
+        <ul class="clean">
+          <li><b>סומטיזציה:</b> רעד ידיים, קשיי שליפה, התקף החרדה במיפוי — הגוף נושא את מה שהנפש מרסנת.</li>
+          <li><b>רומינציה והלקאה עצמית:</b> שחזור אינטראקציות, חרטות על טעויות עבר.</li>
+          <li><b>תנודה בוויסות:</b> בין נוקשות ותקיפות לבין ותרנות וספק עצמי.</li>
+          <li><b>שליטה כהגנה:</b> ניהול הסטינג, מסגור הטיפול כ"ייעוץ", הרשמת המטפל.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>נקודות אחיזה טיפוליות</h4>
+        <ul class="clean">
+          <li><b>גראונדינג ספונטני:</b> מטע הזיתים — תרגול עיגון אינטואיטיבי שכבר עובד.</li>
+          <li><b>רפלקטיביות גבוהה:</b> תובנות הגישור ("אנשים כועסים הם אנשים פגועים"), זיהוי עצמי של דפוסים.</li>
+          <li><b>מוטיבציה חיה:</b> הקשר עם מאיה — והוכחה שהוא מסוגל (שיחת ההקבצות, ניסוי המרפסת).</li>
+          <li><b>חוויית הצלחה בחשיפה:</b> האומגה — התגבר על פחד דרך התנסות חוזרת.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>אזורי רגישות לעבודה</h4>
+        <ul class="clean">
+          <li><b>חומר לא-מעובד:</b> אבל (הכלבה, חבר), המאבק המשפטי, חשיפת המלחמה.</li>
+          <li><b>חרדת אובדן מול מאיה:</b> "מאבד את הילדה" — דת, משמורת, התבגרות.</li>
+          <li><b>איום על הערך העצמי:</b> פיטורים, חיפוש עבודה, גיל, תדמית.</li>
+          <li><b>רגישות אינטרוצפטיבית:</b> פרשנות קטסטרופלית של אותות גוף.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="pivot">
+      <span class="t">נקודת הציר של הטיפול</span>
+      <p>ההסכמה של דורון עם המשגת "הפריבילגיה להרגיש" ועם זיהוי אפקט המטוטלת היא הרגע שבו ההגנה הפכה לראשונה לאובייקט להתבוננות במקום לזהות. זהו הפתח הטבעי לשלב הבא של הטיפול — עבודה חווייתית-קשבית על היחס לתחושות ולרגשות, במקום על תוכנם.</p>
+    </div>
+  </div>
+
+  <footer>מסמך עבודה פנימי · דורון = שם בדוי · לפני כל שימוש חיצוני (מצגת/הגשה) יש לוודא הסוואת פרטים מזהים נוספים (מקומות, תפקידים, תאריכים).</footer>
+</section>
+
+<section class="pane" id="pane-brief">
+  <div class="tab-banner">
+    <svg viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="איור — פרופיל מזוקק לנקודה אחת">
+      <defs>
+        <linearGradient id="br-bg" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#3d5a66"/><stop offset="1" stop-color="#5d9180"/>
+        </linearGradient>
+        <radialGradient id="br-core" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#f1f6f4"/><stop offset="1" stop-color="#84B59F" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="1200" height="220" fill="url(#br-bg)"/>
+      <g fill="none" stroke="#eaf3ef">
+        <circle cx="300" cy="110" r="150" opacity=".10" stroke-width="1.1"/>
+        <circle cx="300" cy="110" r="116" opacity=".16" stroke-width="1.2"/>
+        <circle cx="300" cy="110" r="84" opacity=".24" stroke-width="1.3"/>
+        <circle cx="300" cy="110" r="54" opacity=".4" stroke-width="1.5"/>
+        <circle cx="300" cy="110" r="28" opacity=".6" stroke-width="1.7"/>
+      </g>
+      <circle cx="300" cy="110" r="60" fill="url(#br-core)" class="breathe"/>
+      <circle cx="300" cy="110" r="11" fill="#fbfdfc"/>
+      <g fill="#eaf3ef"><circle cx="470" cy="70" r="3" opacity=".55"/><circle cx="540" cy="150" r="2.4" opacity=".45"/><circle cx="150" cy="160" r="2.6" opacity=".5"/><circle cx="120" cy="64" r="2.2" opacity=".4"/></g>
+      <g stroke="#eaf3ef" stroke-width="1.4" opacity=".5" stroke-linecap="round">
+        <line x1="640" y1="80" x2="820" y2="80"/><line x1="640" y1="110" x2="900" y2="110"/><line x1="640" y1="140" x2="780" y2="140"/>
+      </g>
+    </svg>
+    <span class="banner-kicker"><small>תמצית · פרופיל מזוקק</small>בקריאה אחת</span>
+  </div>
+  <div class="page-head">
+    <span class="crumb">תמצית · פרופיל מזוקק</span>
+    <h2>פרופיל דורון — בקריאה אחת</h2>
+    <p>אותו חומר קליני, מזוקק לעיקר: כרטיס זיהוי, ביטויים סומטיים, כוחות, וחמש תמות מרכזיות לטיפול.</p>
+  </div>
+
+  <div class="chapter" id="b-id">
+    <div class="chapter-head"><span class="session-tag intake">כרטיס זיהוי</span><h3>פרטים, פנייה והמשגה</h3></div>
+    <div class="grid c2">
+      <div class="card">
+        <h4>פרטים כלליים</h4>
+        <ul class="clean">
+          <li>בן 54, רחובות</li>
+          <li>גרוש; אב למאיה (14), משמורת משותפת 50/50</li>
+          <li>עיסוק: הוראה מחליפה · גישור · מילואים (חמ"ל)</li>
+          <li>קריירה ניהולית שהסתיימה בפיטורים (עימות עם מנהל)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>סיבת פנייה</h4>
+        <ul class="clean">
+          <li>הפצרת מאיה לאחר ויכוח בחופשה — מאז אינה לנה בביתו</li>
+          <li>שלושה נושאים: בינאישי (ויסות) · זוגיות · הקשר עם מאיה</li>
+          <li>מגדיר את התהליך כ"ייעוץ" ולא כטיפול</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>ארגון אישיות</h4>
+        <ul class="clean">
+          <li>נוירוטי ברמת תפקוד גבוהה</li>
+          <li>קווים נרקיסיסטיים בולטים: שליטה, תדמית "חזק"</li>
+          <li>כוחות אגו גבוהים; הגנות: אינטלקטואליזציה, רציונליזציה, ניתוק רגשי</li>
+          <li>הדינמיקה משתחזרת בטרנספרנס (ניהול הסטינג, הרשמת המטפל)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>חרדה מרכזית</h4>
+        <ul class="clean">
+          <li>אובדן אהבת אובייקט + אשמה</li>
+          <li>בולטת ביחס למאיה ("מאבד את הילדה")</li>
+          <li>קונפליקט: צורך עמוק בקרבה ⇄ פחד מתלות ואובדן שליטה</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="chapter" id="b-soma">
+    <div class="chapter-head"><span class="session-tag">סומטי</span><h3>ביטויים סומטיים מרכזיים</h3></div>
+    <div class="grid c3">
+      <div class="mini"><span class="t">🏥 מיפוי המוח (MRI)</span><p>התקף חרדה עוצמתי בבדיקה — כאב בחזה, יובש, "גייזר". ביטוי קלאסי של פחד מהתוצאה ואובדן שליטה. הפענוח: תקין לחלוטין.</p></div>
+      <div class="mini"><span class="t">🚗 תאונת הדרכים</span><p>רעד ידיים חזק אחרי תאונה קלה, ללא פחד מודע. לא פרופורציונלי — הגוף נושא מה שהנפש מרסנת.</p></div>
+      <div class="mini"><span class="t">📐 פחד גבהים</span><p>דווקא בגבהים של "אמצע" (מרפסת, מעקה, מתקן שנעצר) — לא בטיסה. מתקשר לקושי עם אי-ודאות ומצבים לא-נחרצים.</p></div>
+    </div>
+    <div class="note" style="margin-top:1rem"><b>הקשר:</b> קשיי שליפה מהזיכרון + רעד ← בירור נוירולוגי מלא (7 בדיקות) ← תקין ← מיוחס לסטרס מצטבר (חמ"ל מאז 7.10, חרדה בריאותית).</div>
+  </div>
+
+  <div class="chapter" id="b-strengths">
+    <div class="chapter-head"><span class="session-tag intake">כוחות</span><h3>כוחות ומשאבים</h3></div>
+    <div class="grid c2">
+      <div class="card">
+        <h4>משאבים פנימיים</h4>
+        <ul class="clean">
+          <li>אינטליגנציה ורהיטות גבוהות; רפלקטיביות מפותחת</li>
+          <li>תובנות מהגישור: "אנשים כועסים הם אנשים פגועים"</li>
+          <li>חוויית הצלחה בחשיפה (האומגה) — לא נמנען ביומיום</li>
+          <li>הורות מחויבת: שיחת ההקבצות, עמידה במבחן הווייפ</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>משאבים סביבתיים ופרקטיים</h4>
+        <ul class="clean">
+          <li>גראונדינג ספונטני: מטע הזיתים — מרחב הרגעה שכבר עובד</li>
+          <li>תחושת ערך ומשמעות מהמילואים ומההוראה</li>
+          <li>רשת: משפחה (אם, אחות), חברות רופאות, מרכז הגישור</li>
+          <li>מוטיבציה גבוהה לתהליך (גם אם במסגור "ייעוץ")</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="chapter" id="b-themes">
+    <div class="chapter-head"><span class="session-tag synth">תמות</span><h3>חמש תמות מרכזיות לטיפול</h3></div>
+
+    <details class="acc">
+      <summary><span class="theme-num">1</span>תדמית "חזק" לעומת פגיעות אמיתית</summary>
+      <div class="acc-body"><p>זהות נרקיסיסטית של "אדם חזק" שסייעה שנים (מאבק הגירושים, החמ"ל) אך גובה מחיר: ביטויים סומטיים, ריחוק רגשי, "חוב רגשי" שנצבר. <b>מטרה:</b> יחס רך יותר לפגיעות הפנימית — "הפריבילגיה להרגיש".</p></div>
+    </details>
+    <details class="acc">
+      <summary><span class="theme-num">2</span>ויסות בינאישי</summary>
+      <div class="acc-body"><p>תנועה מתמדת בין אסרטיביות בריאה לתגובה הנחווית כתוקפנית, ומנגד — ותרנות וספק עצמי. שחזור אינטראקציות בחיפוש "המינון הנכון" — לולאת רומינציה והלקאה עצמית. <b>מטרת הטיפול שהוגדרה:</b> ויסות ואסרטיביות — נקודת איזון גמישה.</p></div>
+    </details>
+    <details class="acc">
+      <summary><span class="theme-num">3</span>הקשר עם מאיה</summary>
+      <div class="acc-body"><p>"כל עולמו". חרדת אובדן עמוקה — ריחוק מאז המשבר, משבר הזהות הדתית, מאבק המשמורת והחלטת השופטת. השלכת ילדותו (קשב לא מאובחן, הורים שלא דרשו) על הדחף להאמין בה ולדחוף אותה. <b>זו גם המוטיבציה וגם האתגר המרכזי.</b></p></div>
+    </details>
+    <details class="acc">
+      <summary><span class="theme-num">4</span>אבל וחומר רגשי לא-מעובד</summary>
+      <div class="acc-body"><p>מות הכלבה המשפחתית, מות הקשרים שנשחקו, גירושים בני 8 שנות מאבק, חשיפה מתמשכת לתכני המלחמה — "חוב רגשי" שטרם עובד, שמבצבץ דרך הגוף ודרך אפקט המטוטלת (מקהות חושים לרגשנות פתאומית).</p></div>
+    </details>
+    <details class="acc">
+      <summary><span class="theme-num">5</span>רגע "הזכות להרגיש"</summary>
+      <div class="acc-body"><p>בפגישה 5 הכיר דורון לראשונה ב"חוב הרגשי" ובכך שמותר לו לחוות רגשות — והסכים עם המשגת המטפל. <b>נקודת ציר בטיפול</b> — פתח לשלב עבודה חדש.</p></div>
+    </details>
+
+    <div class="pivot" id="b-pivot">
+      <span class="t">השורה התחתונה</span>
+      <p>מטופל בתפקוד גבוה שהבעיה שלו אינה תוכן המחשבות אלא היחס אליהן: הימנעות חווייתית, רומינציה, ופרשנות קטסטרופלית של הגוף. ההגנות (אינטלקטואליזציה, שליטה) הן גם המכשול וגם השער — וההסכמה ל"פריבילגיה להרגיש" היא הקרקע שעליה ייבנה השלב הבא.</p>
+    </div>
+  </div>
+
+  <footer>מסמך עבודה פנימי · דורון = שם בדוי · התמצית נאמנה לסיכום המלא בטאב הראשון.</footer>
+</section>
+
+<section class="pane" id="pane-mbct">
+  <div class="tab-banner">
+    <svg viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="איור — מיינדפולנס, נשימה ומצב הוויה">
+      <defs>
+        <linearGradient id="m-bg" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#2f4c52"/><stop offset="1" stop-color="#50808E"/>
+        </linearGradient>
+        <radialGradient id="m-glow" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#bfe0d2" stop-opacity=".8"/><stop offset="1" stop-color="#84B59F" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="1200" height="220" fill="url(#m-bg)"/>
+      <!-- breathing ripples -->
+      <g transform="translate(320 112)">
+        <circle r="130" fill="url(#m-glow)" class="breathe b3"/>
+        <g fill="none" stroke="#dff0e8">
+          <circle r="34" opacity=".7" stroke-width="1.8"/><circle r="60" opacity=".45" stroke-width="1.5" class="breathe"/>
+          <circle r="88" opacity=".28" stroke-width="1.3"/><circle r="118" opacity=".16" stroke-width="1.1"/>
+        </g>
+        <circle r="9" fill="#fbfdfc"/>
+      </g>
+      <!-- olive sprig -->
+      <g transform="translate(880 60)" stroke="#bfe0d2" stroke-width="2.4" fill="none" stroke-linecap="round">
+        <path d="M0,0 C40,40 80,80 120,150"/>
+        <g fill="#84B59F" stroke="none" opacity=".92">
+          <ellipse cx="24" cy="34" rx="17" ry="8" transform="rotate(38 24 34)"/>
+          <ellipse cx="55" cy="72" rx="18" ry="8.5" transform="rotate(40 55 72)"/>
+          <ellipse cx="86" cy="112" rx="17" ry="8" transform="rotate(44 86 112)"/>
+          <ellipse cx="44" cy="52" rx="16" ry="7.5" transform="rotate(-58 44 52)"/>
+          <ellipse cx="74" cy="92" rx="16" ry="7.5" transform="rotate(-55 74 92)"/>
+        </g>
+        <circle cx="100" cy="128" r="7" fill="#5d9180" stroke="none"/>
+        <circle cx="116" cy="146" r="6" fill="#5d9180" stroke="none"/>
+      </g>
+      <!-- hourglass (3MBS) -->
+      <g transform="translate(640 110)" stroke="#dff0e8" stroke-width="2.2" fill="none" opacity=".7" stroke-linejoin="round">
+        <path d="M-26,-40 L26,-40 L4,0 L26,40 L-26,40 L-4,0 Z"/>
+        <line x1="-32" y1="-40" x2="32" y2="-40" stroke-linecap="round"/>
+        <line x1="-32" y1="40" x2="32" y2="40" stroke-linecap="round"/>
+        <path d="M-16,-32 L16,-32 L0,-8 Z" fill="#dff0e8" stroke="none" opacity=".55"/>
+        <path d="M0,8 L14,34 L-14,34 Z" fill="#dff0e8" stroke="none" opacity=".55"/>
+      </g>
+    </svg>
+    <span class="banner-kicker"><small>שלב ב' · סקירת ספרות</small>פרוטוקול MBCT</span>
+  </div>
+  <div class="page-head">
+    <span class="crumb">שלב ב' · סקירת ספרות · הפרוטוקול לבדו</span>
+    <h2>MBCT — מיינדפולנס כמודוס של יחס לחוויה</h2>
+    <p>סקירה מאורגנת של הפרוטוקול הטיפולי, מנותקת בשלב זה מהמטופל. הטעות השכיחה ביותר היא להתייחס למיינדפולנס כטכניקת הרפיה או כ"כלי" קוגניטיבי נגד תסמינים — הוא איננו אף אחד מהם, אלא מודוס שונה מהותית של יחס לחוויה הפנימית. כל החומר כאן יזין את שלב ג', שבו נחבר את המנגנונים לפרופיל הספציפי של דורון.</p>
+    <div class="chips">
+      <span class="chip">גל שלישי · מבוסס <strong>Segal, Williams &amp; Teasdale</strong></span>
+      <span class="chip">שינוי <strong>היחס</strong> למחשבה, לא תוכנה</span>
+      <span class="chip">פורמולציה לפני פרוטוקול</span>
+    </div>
+  </div>
+
+  <div class="chapter" id="m-def">
+    <div class="chapter-head"><span class="session-tag intake">הגדרה</span><h3>מהו MBCT — המסגרת התיאורטית</h3></div>
+
+    <details class="acc" open>
+      <summary><span class="twist">‹</span>ההגדרה התפעולית (Bishop et al., 2004)</summary>
+      <div class="acc-body">
+        <p>מעבר ל"לשים לב בכוונה", המודל המצוטט והקליני ביותר הוא מודל הקונצנזוס של Bishop ועמיתיו, שפותח בדיוק משום שלשדה חסרה הגדרה ניתנת לבחינה. הוא מציע <b>שני רכיבים נבדלים אך מתקיימים זה בזה:</b></p>
+        <div class="grid c2">
+          <div class="card">
+            <h4>רכיב 1 · ויסות עצמי של קשב</h4>
+            <p style="font-size:.9rem">המטופל מקיים בכוונה קשב על החוויה המיידית (לרוב עוגן חושי כמו הנשימה), ומגביר בכך זיהוי של אירועים מנטליים בהווה. שלוש תת-יכולות:</p>
+            <ul class="clean" style="margin-top:.5rem">
+              <li><b>קשב מקיים</b> — שמירת ערנות על האובייקט הנבחר.</li>
+              <li><b>מיתוג קשב</b> — ההחזרה הגמישה של הקשב לעוגן לאחר שנדידה זוהתה. ה"הבחנה-והחזרה" <em style="color:var(--clay);font-style:normal;font-weight:600">היא</em> החזרה שבונה את המיומנות — לא ההישארות.</li>
+              <li><b>עיכוב עיבוד אלבורטיבי</b> — אי-היסחפות אל זרם המחשבות והנרטיבים שעולים סביב החוויה.</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4>רכיב 2 · אוריינטציה לחוויה</h4>
+            <p style="font-size:.9rem">עמדה <b>עֶמדתית</b> כלפי כל מה שעולה בשדה המודעות, המאופיינת ב<b>סקרנות, פתיחות וקבלה</b>.</p>
+            <p style="font-size:.9rem;margin-top:.5rem">זהו הרכיב שמבדיל מיינדפולנס מאימון ריכוז גרידא. אפשר לאמן קשב על להבת נר במשך שעות במאמץ עצום ולא להפיק דבר טיפולי — <b>האוריינטציה</b>, החום והנכונות כלפי החוויה, היא המרכיב הפעיל.</p>
+          </div>
+        </div>
+        <div class="note"><b>נקודת הדרכה:</b> מטופלים (ומטפלים מתחילים) מאמינים שהמטרה היא מוח ריק ונקי מהסחות. יש למסגר מחדש במפורש: ה"חזרה" בחדר הכושר הקוגניטיבי היא <b>הרגע של ההבחנה שנדדת והחזרה — ללא ביקורת עצמית</b>. מוח נודד אינו כישלון; הוא חומר הגלם של התרגול.</div>
+      </div>
+    </details>
+
+    <details class="acc" id="m-pillars">
+      <summary><span class="twist">‹</span>שלוש עמודות העמדה</summary>
+      <div class="acc-body">
+        <p>לפי Kabat-Zinn ו-MBCT, שלוש עמדות שיש לטפח <b>חווייתית</b> בחדר — לעולם לא רק להסביר דידקטית:</p>
+        <div class="pillars">
+          <div class="pillar"><span class="t">⚖️ אי-שיפוטיות</span><p>תצפית על החוויה ללא שכבת ההערכה הרפלקסיבית ("טוב / רע / לא אמור לקרות"). המיומנות הגבוהה: <em>להבחין במוח השופט עצמו</em> כאירוע מנטלי נוסף — לא להפסיק לשפוט (בלתי אפשרי), אלא לראות את השיפוט כתוכן שחולף.</p></div>
+          <div class="pillar"><span class="t">⏱️ מיקוד בהווה</span><p>הקשב מוזמן שוב ושוב אל <em>מה שמתרחש עכשיו</em>, בניגוד לקוגניציה עבר-ממוקדת (דיכאונית, רומינטיבית) ועתיד-ממוקדת (חרדתית, קטסטרופלית). זהו המנגנון המבני ששובר את הארכיטקטורה הזמנית של דיכאון וחרדה כאחד.</p></div>
+          <div class="pillar"><span class="t">🌊 קבלה רדיקלית</span><p>העמודה הקשה ביותר. קבלה כאן <em>אינה</em> השלמה, אישור או פסיביות — אלא נכונות לתת לחוויה להיות כפי שהיא כבר, במקום להשקיע אנרגיה בהתנגדות. הפרדוקס: <em>המאבק נגד מצב פנימי לא-רצוי הוא לעיתים מקור סבל גדול יותר מהמצב עצמו</em> (הגשר ל"הימנעות חווייתית" ב-ACT).</p></div>
+        </div>
+      </div>
+    </details>
+
+    <details class="acc" id="m-modes">
+      <summary><span class="twist">‹</span>מצב עשייה מול מצב הוויה (מודל ICS — Barnard &amp; Teasdale)</summary>
+      <div class="acc-body">
+        <p>זהו <b>מנוע התיאוריה המרכזי של MBCT</b> וההבחנה החשובה ביותר. שני מצבי-מוח — מערכות הפעלה קוגניטיביות-רגשיות נבדלות:</p>
+        <div class="mode-compare">
+          <div class="col doing">
+            <h5>⚙️ מצב עשייה (Doing)</h5>
+            <div class="row"><b>תפקוד מרכזי</b>פתרון בעיות מוכוון-מטרה</div>
+            <div class="row"><b>מנגנון</b>ניטור פערים — השוואה מתמדת בין המצב הנוכחי לרצוי, ומאמץ לסגור את הפער</div>
+            <div class="row"><b>יחס למחשבה</b>מחשבות כייצוג מילולי ומדויק של המציאות</div>
+            <div class="row"><b>עמדה זמנית</b>עבר/עתיד (רומינטיבי, צופה)</div>
+            <div class="row"><b>אופן ידיעה</b>מושגי, מופשט, מילולי</div>
+          </div>
+          <div class="col being">
+            <h5>🌿 מצב הוויה (Being)</h5>
+            <div class="row"><b>תפקוד מרכזי</b>חוויה ישירה</div>
+            <div class="row"><b>מנגנון</b>אִפשור — לחוויה מותר להיות כפי שהיא; אין פער לסגור</div>
+            <div class="row"><b>יחס למחשבה</b>מחשבות כאירועים מנטליים חולפים בשדה המודעות</div>
+            <div class="row"><b>עמדה זמנית</b>הווה, חושי, מיידי</div>
+            <div class="row"><b>אופן ידיעה</b>לא-מושגי, חושי, מגולם בגוף</div>
+          </div>
+        </div>
+        <div class="mode-mid">הפתולוגיה: מצב עשייה <b>מיושם בטעות על מצבים רגשיים פנימיים</b></div>
+        <div class="clin" style="margin-top:.85rem"><b>למה זה קריטי:</b> מצב עשייה אדפטיבי מאוד לבעיות אינסטרומנטליות (תיקון צינור, תכנון מסלול). הפתולוגיה מתעוררת כשהוא מופעל על רגש: כשמטופל מציב "לא להרגיש עצב" כמטרה, מנטר-הפערים נדרך ודוגם שוב ושוב את מצב הרוח ("עדיין עצוב? למה? מה לא בסדר איתי?") — <b>וכל דגימה מעמיקה את המצב שהיא מבקשת לבטל</b>. זהו המנוע הקוגניטיבי של רומינציה. מטרת MBCT: יכולת נרכשת לזהות את מצב העשייה ולעבור בכוונה למצב הוויה.</div>
+      </div>
+    </details>
+  </div>
+
+  <div class="chapter" id="m-mech">
+    <div class="chapter-head"><span class="session-tag">מנגנונים</span><h3>מנגנוני השינוי הקליני — למה זה עובד</h3></div>
+    <p class="chapter-lede">שלושת המנגנונים מבוססי-הראיות. כל בחירת התערבות בשלב ג' תעוגן באחד מהם.</p>
+
+    <div class="mech">
+      <div class="m">
+        <div class="ico">👁️</div>
+        <h5>1 · דה-צנטרינג / Reperceiving</h5>
+        <p>המעבר המטה-קוגניטיבי מהיות <b>שקוע ב</b>מחשבות ורגשות (מאוחד איתם, מקבלם כאמת) ל<b>תצפית</b> עליהם כאירועים מנטליים חולפים. Shapiro מכנה זאת reperceiving וממסגר כמטא-מנגנון העל. <b>זהו ההבדל המכונן בין גל שני (מוקד-תוכן) לגל שלישי (מוקד-יחס).</b></p>
+      </div>
+      <div class="m">
+        <div class="ico">⟲</div>
+        <h5>2 · שבירת לולאת הרומינציה</h5>
+        <p>רומינציה היא תהליך מילולי-מושגי. עיגון הקשב בחוויה חושית ישירה <b>מתחרה על אותם משאבי קשב מוגבלים</b> ומותיר פחות קיבולת ללולאה. בנוסף: <b>זיהוי מוקדם של הפרודרום</b> (ההידוק הראשון, המחשבה הרומינטיבית הראשונה) כשעוד אפשר להתערב.</p>
+      </div>
+      <div class="m">
+        <div class="ico">🛡️</div>
+        <h5>3 · סבילות רגשית וחשיפה</h5>
+        <p>פנייה אל תחושה קשה <b>בקבלה וללא הימנעות</b> היא צורה של חשיפה אינטרוצפטיבית. על פני חזרות, החוויה הפנימית המאוימת <b>מופרכת</b> — המטופל לומד חווייתית ש"אני יכול להרגיש חרדה/אבל בגוף וזה לא הורס אותי, וזה חולף". מפרק הימנעות חווייתית ובונה גמישות פסיכולוגית.</p>
+      </div>
+    </div>
+
+    <h5 style="font-family:var(--font-display);font-size:1.1rem;color:var(--ink);margin:1.6rem 0 .5rem">דה-צנטרינג: ההבדל בין גל שני לגל שלישי</h5>
+    <div class="reframe">
+      <div class="side from"><b>גל שני · שינוי תוכן</b>"המחשבה 'אני כישלון' — עד כמה היא מדויקת?" הוכחות בעד ונגד; רה-סטרוקטורציה של המחשבה עצמה.</div>
+      <div class="mid">←</div>
+      <div class="side to"><b>גל שלישי · שינוי יחס</b>"יש מחשבה שאני כישלון." המחשבה לא נעלמת — אבל אני לא <em>הוא</em> המחשבה. שינוי במערכת היחסים, לא בתוכן.</div>
+    </div>
+
+    <details class="acc" id="m-relapse" style="margin-top:1.1rem">
+      <summary><span class="twist">‹</span>השערת ההפעלה הדיפרנציאלית (Teasdale, 2002) ותיוג רגשי</summary>
+      <div class="acc-body">
+        <p><b>מנגנון ההישנות:</b> אצל מטופלים שהחלימו מדיכאון, אפילו דיספוריה קלה עלולה להפעיל מחדש את כל הרשת האסוציאטיבית של החשיבה הדיכאונית, ולהצית רומינציה ("למה אני מרגיש כך? מה לא בסדר איתי?") — שמניעה את הספירלה היורדת. דה-צנטרינג, ולא שינוי בתוכן, הוא שמנבא הגנה מפני הישנות. MBCT מאמן זיהוי מוקדם של הפרודרום, <b>לפני</b> שהספירלה בלתי ניתנת לעצירה.</p>
+        <div class="sub">
+          <h5>Affect Labeling — "לתת שם מרגיע" (Lieberman et al., 2007)</h5>
+          <p>מתן שם מילולי עדין לרגש קשור בהפחתת ריאקטיביות של האמיגדלה דרך גיוס פרה-פרונטלי. <em style="color:var(--clay);font-style:normal;font-weight:600">Naming it tames it</em> — לא ניתוח, רק תיוג פשוט ומרחיק.</p>
+        </div>
+        <div class="label-row">
+          <div class="bad"><span class="tag">❌ לא לעשות</span>"אני חרד." — זיהוי מוחלט עם הרגש, שמגביר ריאקטיביות.</div>
+          <div class="good"><span class="tag">✅ לעשות</span>"יש חרדה." / "אני מבחין שיש כרגע חרדה." — מרחק בריא, הפחתת עוצמה.</div>
+        </div>
+      </div>
+    </details>
+  </div>
+
+  <div class="chapter" id="m-tools">
+    <div class="chapter-head"><span class="session-tag">פרקטיקה</span><h3>הכלים הקליניים — הפרוטוקול בפועל</h3></div>
+    <p class="chapter-lede">כלל-העל בהנחיה: שפה מזמינה ולא פקודות; לעולם לא להבטיח הרפיה — למסגר כ"ניסויים במודעות"; להתרגל <b>עם</b> המטופל בחדר; ולעבד כל תרגול ב-Inquiry.</p>
+
+    <details class="acc" open>
+      <summary><span class="twist">‹</span>כלי 1 · סריקת גוף (Body Scan) — 10–45 דק'</summary>
+      <div class="acc-body">
+        <p><b>מטרה קלינית:</b> חידוש מגע עם תחושה גופנית ישירה, אימון קשב מקיים-ומחליף, וטיפוח עמדת ה"אִפשור" כלפי תחושה ניטרלית, נעימה <em>ולא-נעימה</em>. הווסילה המרכזית ללמד ש<b>אפשר להיות עם תחושה מבלי לפעול עליה</b>.</p>
+        <ul class="clean">
+          <li><b>מסגור:</b> "זה לא על הרפיה או שינוי. זה על הבאת קשב ידידותי וסקרן אל הגוף, בדיוק כפי שהוא."</li>
+          <li><b>רצף:</b> מהנשימה והגוף כשלם, ואז שיטתית מבהונות כף הרגל השמאלית כלפי מעלה. להזמין "לנשום אל תוך" ו"מתוך" כל אזור.</li>
+          <li><b>נדידת מוח:</b> למסגר מראש כצפויה ולא-שגיאה — הרגע של ההבחנה הוא התרגול.</li>
+          <li><b>כאב/אי-נוחות:</b> הזדמנות, לא בעיה. או חקירה סקרנית של גבולות התחושה (כאן מתאמנים דה-צנטרינג וחשיפה), או הסטת קשב <em>כבחירה מודעת, לא בריחה</em> — והסוכנוּת עצמה מרפאת.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="acc">
+      <summary><span class="twist">‹</span>כלי 2 · מרחב הנשימה — 3 דקות (3MBS)</summary>
+      <div class="acc-body">
+        <p>ההתערבות הניידת החשובה ביותר ב-MBCT, וזו שהמטופל הכי יישתמש בה בין פגישות ובמשבר. מבנה של <b>שעון חול: רחב ← צר ← רחב</b> — מעבר מכוון מתוך מצב עשייה/טייס אוטומטי.</p>
+        <div class="flow">
+          <div class="step"><span class="n">שלב 1 · רחב</span><div class="h">מודעות</div><p>"מה כאן עכשיו?" מצאי של מחשבות, רגשות (במיוחד פנייה אל הלא-נעים) ותחושות גוף. שובר את הטייס האוטומטי.</p></div>
+          <div class="arrow">←</div>
+          <div class="step"><span class="n">שלב 2 · צר</span><div class="h">איסוף</div><p>הפניית הקשב המאוסף למוקד יחיד — תחושות הנשימה, לרוב בבטן. הנשימה כעוגן להווה ונקודת ייצוב.</p></div>
+          <div class="arrow">←</div>
+          <div class="step"><span class="n">שלב 3 · רחב</span><div class="h">התרחבות</div><p>הרחבת הקשב מהנשימה לכל הגוף, היציבה והבעת הפנים — תחושת הגוף כשלם, מוחזקת ברווחה וקבלה.</p></div>
+        </div>
+        <p class="hourglass-cap">שתי גרסאות: רגילה (מתוזמנת, ~3×/יום, לבניית הרגל) ומגיבה (בסימן הראשון של מצוקה). <b>לא</b> כפתור להעלמת הרגש — אלא צעד מכוון אל יחס רחב ומרוחק יותר.</p>
+      </div>
+    </details>
+
+    <details class="acc">
+      <summary><span class="twist">‹</span>כלי 3 · נשימה כעוגן ותנועה מודעת</summary>
+      <div class="acc-body">
+        <div class="sub">
+          <h5>מדיטציית נשימה</h5>
+          <p>יציבה ערה-אך-רגועה; קשב לתחושות הנשימה (בטן או נחיריים) — שהמטופל ימצא היכן הוא חש זאת בבירור. <b>לא לשלוט בנשימה</b> — שליטה היא מלכודת של מצב עשייה וטריגר שכיח לחרדה סומטית. כשהמוח נודד — לציין בעדינות ולחזור. <em>החזרה היא כל התרגול.</em></p>
+        </div>
+        <div class="sub">
+          <h5>תנועה מודעת — קו ראשון לחרדה סומטית</h5>
+          <p>מתיחה או הליכה איטית עם קשב לתחושה פרופריוצפטיבית וקינסתטית. <b>קו ראשון למטופלים שהשקט בלתי-נסבל להם, שמתנתקים בשכיבה, או חרדים סומטית.</b> התנועה נותנת לקשב עוגן עשיר יותר וסף כניסה נמוך יותר, ועוקפת את הלולאה המילולית.</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="acc" id="m-inquiry">
+      <summary><span class="twist">‹</span>כלי 4–5 · Inquiry — עיבוד החוויה (הרכיב המיומן ביותר)</summary>
+      <div class="acc-body">
+        <p>הדיאלוג המעבד מיד לאחר תרגול — המקום שבו החוויה הופכת לתובנה קלינית, והחלק שמבדיל פסיכותרפיסט מהקלטת אפליקציה. <b>הכלל הקרדינלי: להישאר עם התהליך, לא עם הסיפור/התוכן.</b></p>
+        <div class="flow">
+          <div class="step"><span class="n">שכבה 1</span><div class="h">חוויה ישירה</div><p>"מה שמת לב אליו — בגוף, בתחושה, במוח?" חושי, ממשי.</p></div>
+          <div class="arrow">←</div>
+          <div class="step"><span class="n">שכבה 2</span><div class="h">רפלקציה</div><p>"לאן נדד המוח? מה עשית כשזיהית?" תהליך, לא תוכן.</p></div>
+          <div class="arrow">←</div>
+          <div class="step"><span class="n">שכבה 3</span><div class="h">תמונה גדולה</div><p>"איך זה מתקשר לאופן שבו אתה מתמודד בחיי היומיום?" גישור.</p></div>
+        </div>
+        <p style="margin-top:.9rem;font-weight:600;color:var(--ink)">בנק שאלות פנומנולוגי:</p>
+        <ul class="qbank">
+          <li>"מה שמת לב?" — הפותח האוניברסלי.</li>
+          <li>"לאן נדד המוח? ואיך היה להחזיר אותו?"</li>
+          <li>"אילו תחושות היו בגוף? הן נשארו או השתנו תוך כדי תצפית?"</li>
+          <li>"מה קרה לתחושה כשפנית אליה במקום ממנה?"</li>
+          <li>"מה ההבדל בין <em>להחזיק</em> מחשבה לבין <em>להבחין</em> שאתה מחזיק בה?" (שאלת הדה-צנטרינג — זהב.)</li>
+          <li>"היה דחף לתקן, לשנות או להיפטר ממשהו? איך הרגיש הדחף?" (חושף מצב עשייה בזמן-אמת.)</li>
+          <li class="warn">⚠️ לא לשאול "למה?" — מפעיל מחדש מצב עשייה. רק "מה?" ו"איך?".</li>
+        </ul>
+        <div class="note" style="margin-top:.85rem"><b>עמדה:</b> לגלם, לא להרצות; להיות סקרן <em>לצד</em> המטופל. לאמת "כלום לא קרה / לא הצלחתי להתרכז" כנתון לגיטימי לחלוטין. <b>לעולם לא לתת ל-Inquiry לקרוס להרגעה או פתרון בעיות</b> — ברגע שמתחילים לתקן, מדגימים מצב עשייה ומבטלים את השיעור.</div>
+      </div>
+    </details>
+  </div>
+
+  <div class="chapter" id="m-obstacles">
+    <div class="chapter-head"><span class="session-tag synth">זהירות</span><h3>מכשולים, התנגדות והתוויות-נגד</h3></div>
+    <p class="chapter-lede">מיינדפולנס אינו בלתי-מזיק או מותווה באופן אוניברסלי. תופעות לוואי אמיתיות וקיימות (Lindahl, Britton). שני המכשולים הקריטיים ביותר לפרופיל מורכב:</p>
+
+    <details class="acc" open>
+      <summary><span class="twist">‹</span>נוקשות קוגניטיבית, אינטלקטואליזציה ו"זה לא עובד"</summary>
+      <div class="acc-body">
+        <p><b>הצגה:</b> המטופל המילולי-אנליטי שרוצה <em>להבין</em> מיינדפולנס מושגית, מתווכח על המנגנון, או מדווח "המוח שלי מהיר מדי", "אני לא מצליח לרוקן את המוח", "אני עושה את זה לא נכון".</p>
+        <div class="clin"><b>פורמולציה:</b> זהו מצב עשייה שמשתלט — המטופל מנסה <em>להשיג</em> מיינדפולנס כמטרה, מנטר את הפער בין מוחו הסואן למוח "ריק" מדומיין, ומייצר תסכול. <b>ההתנגדות היא הפתולוגיה שהפכה גלויה — חומר קליני, לא מכשול לעקוף.</b></p>
+        <ul class="clean" style="margin-top:.6rem">
+          <li><b>למסגר מחדש את המטרה:</b> "ריקון המוח אינו המטרה ואינו אפשרי. המוח מייצר מחשבות כמו שהלב שואב דם. מוח סואן נותן לך <em>יותר</em> הזדמנויות לתרגל את החזרה."</li>
+          <li><b>להשתמש בהתנגדות כאובייקט:</b> "אתה מבחין במוח דוהר ובשיפוט שאתה עושה לא נכון — בוא נהפוך <em>את זה</em> למה שאנו צופים בו."</li>
+          <li><b>להוביל עם הגוף, לא הנשימה/מוח:</b> סריקת גוף ותנועה עוקפות את המערכת המילולית שמזינה את ההגנה.</li>
+          <li><b>לא להסביר יותר מדי מראש:</b> נימוק ארוך מזין את ההגנה. מסגור קצר ← חוויה ← Inquiry. התובנה חייבת להיות חווייתית, לא מנומקת.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="acc" id="m-trauma">
+      <summary><span class="twist">‹</span>חרדה סומטית, פאניקה ודיסוציאציה בפנייה פנימה (הקריטי ביותר)</summary>
+      <div class="acc-body">
+        <p>עבור חלק מהמטופלים, פנייה פנימה אינה מרגיעה אלא מאיימת. עצימת עיניים, קשב לנשימה או סריקת גוף עלולים להצית:</p>
+        <ul class="clean">
+          <li><b>פאניקה / חרדה סומטית:</b> קשב לנשימה מגביר מודעות אינטרוצפטיבית, שאצל מטופלים נוטים-לפאניקה או חרדי-בריאות מגבירה פרשנות קטסטרופלית של תחושות נורמליות ("הנשימה מרגישה לא נכון ← אני נחנק"). פרדוקסלי ולא נדיר.</li>
+          <li><b>דיסוציאציה / דה-פרסונליזציה:</b> אצל ניצולי טראומה, הפנייה השקטה פנימה עלולה להוריד הגנות ולהצית פלאשבקים או קיפאון. <b>פרוטוקולים סטנדרטיים לא-מותאמים עלולים להיות מטראמים מחדש</b> (Treleaven, 2018).</li>
+        </ul>
+        <p style="font-weight:600;color:var(--ink);margin-top:.5rem">אסטרטגיות ניהול — לבנות בטיחות מההתחלה:</p>
+        <ul class="clean">
+          <li><b>טיטרציה וסוכנוּת:</b> "אתה מוזמן להשאיר עיניים פקוחות במבט רך"; "אפשר לעצור בכל רגע — אתה תמיד בשליטה." מנגנון טיפולי מרכזי, לא משפט סרק.</li>
+          <li><b>עוגנים חיצוניים במקום פנימיים:</b> צלילים בחדר, מגע כפות הרגליים ברצפה, חפץ בשדה הראייה. <b>הנשימה אינה חובה ולרוב היא העוגן הראשון הלא-נכון</b> לאוכלוסייה זו.</li>
+          <li><b>תנועה על פני שקט, עיניים פקוחות על עצומות, קצר על ארוך.</b></li>
+          <li><b>חלון הסבילות:</b> לעקוב אחר היפר-עוררות (פאניקה) או היפו-עוררות (ניתוק). אם המטופל יוצא מהחלון — <b>לעצור ולעגן מחדש</b> לפני כל עיבוד. לא "לדחוף דרך".</li>
+          <li><b>לשלב את העבודה:</b> לבסס ויסות ועיגון <em>לפני</em> תרגול ממוקד-פנים. לטראומה משמעותית — מיינדפולנס הוא התערבות של שלב מאוחר.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="acc" id="m-screen">
+      <summary><span class="twist">‹</span>קריטריוני סינון והתוויה</summary>
+      <div class="acc-body">
+        <div class="screen-grid">
+          <div class="ok">
+            <h5>✅ מתאים ל-MBCT</h5>
+            <ul class="clean">
+              <li>הפוגה / החלמה (לא שלב חריף)</li>
+              <li>תפקוד יחסי תקין</li>
+              <li>מוכנוּת לחקירה עצמית</li>
+              <li>היסטוריה של אפיזודות חוזרות</li>
+            </ul>
+          </div>
+          <div class="caution">
+            <h5>⚠️ זהירות / התאמה נדרשת</h5>
+            <ul class="clean">
+              <li>דיכאון חריף פעיל</li>
+              <li>טראומה בלתי-מעובדת (Treleaven 2018)</li>
+              <li>נטייה לדיסוציאציה</li>
+              <li>חרדה סומטית חמורה ברמה עכשווית; אובדנות פעילה לא יציבה; פסיכוזה חריפה</li>
+            </ul>
+          </div>
+        </div>
+        <div class="note" style="margin-top:.85rem"><b>חשוב:</b> MBCT תוקף ספציפית עבור מטופלים <b>שהחלימו מדיכאון חוזר ונמצאים ברמיסיה</b> — לא לאפיזודה דיכאונית אקוטית. התאמת ההתערבות לשלב המחלה היא טעות מתחילים שכיחה.</div>
+      </div>
+    </details>
+
+    <h5 style="font-family:var(--font-display);font-size:1.05rem;color:var(--ink);margin:1.5rem 0 .6rem">התאמות טיפוליות — סימוכין מהיר</h5>
+    <ul class="clean">
+      <li><b>לקצר הכל</b> למתחילים ולחרדים (תרגול נשימה של 3 דקות, לא סריקה של 40).</li>
+      <li><b>למסגר מראש</b> שנדידה, אי-שקט ו"כישלון" צפויים ואינם בעיות.</li>
+      <li><b>להתרגל עם המטופל</b> בחדר — לא למסור הקלטה ודף שיעורי בית.</li>
+      <li><b>להחזיק את התרגולים בקלילות:</b> הם וסילות לטיפוח דה-צנטרינג, אִפשור ומיתוג-מצבים — לא מטרות. אם תרגול מסוים מערער מטופל באופן עקבי — <em>לשנות את התרגול, לא את המטופל</em>.</li>
+    </ul>
+
+    <div class="bridge">
+      <span class="t">הגשר לשלב ג'</span>
+      <p>בכל אחד מהמרכיבים לעיל — מצבי המוח, שלושת המנגנונים, הכלים, והמכשולים — קיים וו תפיסה שמתחבר ישירות לפרופיל של דורון: הביטויים הסומטיים, זהות "האדם החזק" כמצב עשייה נוקשה, חרדת האובדן מול מאיה, והאינטלקטואליזציה. שלב ג' ייקח כל מנגנון מכאן ויראה <b>איזו בעיה ספציפית של דורון הוא פוגש, ובאיזה אופן הוא עשוי לעזור.</b></p>
+    </div>
+  </div>
+
+  <div class="chapter" id="m-refs">
+    <div class="chapter-head"><span class="session-tag intake">ביבליוגרפיה</span><h3>מקורות מרכזיים</h3></div>
+    <ul class="refs">
+      <li><b>Bishop, S. R., Lau, M., Shapiro, S., et al. (2004).</b> Mindfulness: A proposed operational definition. <i>Clinical Psychology: Science and Practice, 11</i>(3). <span>— המודל הדו-רכיבי.</span></li>
+      <li><b>Segal, Z. V., Williams, J. M. G., &amp; Teasdale, J. D. (2013).</b> <i>Mindfulness-Based Cognitive Therapy for Depression</i> (2nd ed.). Guilford. <span>— הפרוטוקול, מצבי עשייה/הוויה, דה-צנטרינג, Inquiry, 3MBS.</span></li>
+      <li><b>Kabat-Zinn, J. (1990/2013).</b> <i>Full Catastrophe Living</i>. <span>— MBSR, סריקת גוף, יסודות העמדה.</span></li>
+      <li><b>Shapiro, S. L., et al. (2006).</b> Mechanisms of mindfulness. <i>J. Clinical Psychology, 62</i>(3). <span>— Reperceiving כמטא-מנגנון.</span></li>
+      <li><b>Teasdale, J. D., et al. (2002).</b> Metacognitive awareness and prevention of relapse. <i>JCCP, 70</i>(2). <span>— דה-צנטרינג מנבא הגנה מהישנות.</span></li>
+      <li><b>Lieberman, M. D., et al. (2007).</b> Putting feelings into words. <i>Psychological Science, 18</i>(5). <span>— המנגנון הנוירלי של תיוג רגשי.</span></li>
+      <li><b>Treleaven, D. A. (2018).</b> <i>Trauma-Sensitive Mindfulness</i>. Norton. <span>— התוויות-נגד והתאמות.</span></li>
+      <li><b>Lindahl, J. R., et al. (2017).</b> The varieties of contemplative experience. <i>PLoS ONE, 12</i>(5). <span>— תופעות לוואי של מדיטציה.</span></li>
+    </ul>
+  </div>
+
+  <footer>שלב ב' · סקירת הספרות מנותקת מהמטופל בכוונה. השלב הבא (ג') יחבר כל מנגנון לפרופיל של דורון.</footer>
+</section>
+
+<section class="pane" id="pane-match">
+  <div class="tab-banner">
+    <svg viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="איור — המרווח בין הגירוי לתגובה, החיבור">
+      <defs>
+        <linearGradient id="x-bg" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#27424d"/><stop offset=".5" stop-color="#34525f"/><stop offset="1" stop-color="#27424d"/>
+        </linearGradient>
+        <radialGradient id="x-gap" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#e8c4a3" stop-opacity=".95"/>
+          <stop offset=".4" stop-color="#c2703e" stop-opacity=".5"/>
+          <stop offset="1" stop-color="#c2703e" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <rect width="1200" height="220" fill="url(#x-bg)"/>
+      <!-- left mass: stimulus -->
+      <g fill="none" stroke="#84B59F" stroke-linecap="round">
+        <path d="M360,40 A80,80 0 0 0 360,180" stroke-width="3" opacity=".85"/>
+        <path d="M300,55 A70,70 0 0 0 300,165" stroke-width="2" opacity=".5"/>
+        <path d="M245,72 A58,58 0 0 0 245,148" stroke-width="1.5" opacity=".3"/>
+      </g>
+      <!-- right mass: response -->
+      <g fill="none" stroke="#7fb6a4" stroke-linecap="round">
+        <path d="M840,40 A80,80 0 0 1 840,180" stroke-width="3" opacity=".85"/>
+        <path d="M900,55 A70,70 0 0 1 900,165" stroke-width="2" opacity=".5"/>
+        <path d="M955,72 A58,58 0 0 1 955,148" stroke-width="1.5" opacity=".3"/>
+      </g>
+      <!-- the luminous gap (the מרווח) -->
+      <circle cx="600" cy="110" r="120" fill="url(#x-gap)" class="breathe"/>
+      <circle cx="600" cy="110" r="13" fill="#fbeede"/>
+      <!-- dotted bridge across the gap -->
+      <g fill="#e8c4a3">
+        <circle cx="430" cy="110" r="4" opacity=".9"/><circle cx="486" cy="110" r="3.6" opacity=".75"/>
+        <circle cx="543" cy="110" r="3.2" opacity=".6"/><circle cx="657" cy="110" r="3.2" opacity=".6"/>
+        <circle cx="714" cy="110" r="3.6" opacity=".75"/><circle cx="770" cy="110" r="4" opacity=".9"/>
+      </g>
+    </svg>
+    <span class="banner-kicker"><small>שלב ג' · מטופל ⇄ פרוטוקול</small>החיבור · The Match</span>
+  </div>
+  <div class="page-head">
+    <span class="crumb">שלב ג' · נקודת החיבור · מטופל ⇄ פרוטוקול</span>
+    <h2>למה MBCT, לאיזו סוגיה, ובאיזה אופן</h2>
+    <p>זהו לב הרפרט. לא כל סוגיה של דורון נכנסת לכאן — בחרנו בכוונה מספר מצומצם של נקודות מרכזיות שהמיינדפולנס נוגע בהן ישירות. כל ציר חיבור בנוי באותה צורה: <b>מה אצל דורון</b> (מהסיכום) ← <b>איזה מנגנון פוגש את זה</b> (מהספרות) ← <b>איך זה מועבר ומה הקושי</b>. זוהי הקרקע שעליה תיבנה המצגת.</p>
+    <div class="chips">
+      <span class="chip">4 צירי חיבור</span>
+      <span class="chip">3 הסוגיות → מכנה משותף אחד</span>
+      <span class="chip">מנוף = גם מכשול</span>
+    </div>
+  </div>
+
+  <div class="chapter" id="x-thesis">
+    <div class="chapter-head"><span class="session-tag synth">התזה</span><h3>התזה המרכזית של הרפרט</h3></div>
+    <div class="thesis">
+      <div class="lead">המשאלה המוצהרת של דורון — "להפוך לטפלון", שדברים פחות ישפיעו עליו — היא בדיוק היעד של מיינדפולנס, אבל לא בדרך שהוא מתכוון אליה.</div>
+      <p>דורון מבקש <span class="key">פחות תגובתיות</span>: לא להידלק מתלמיד, מתאונה, מהבת. הוא מדמיין שהפתרון הוא <span class="key">שריון עבה יותר</span> — עוד ניתוק, עוד "חוסן". אבל הסיכום מראה שהשריון הזה <span class="key">כבר גובה את מחירו</span>: סומטיזציה, התקף חרדה, רומינציה, ו"אפקט מטוטלת" שמטיח אותו בין קהות חושים לרגשנות פתאומית.</p>
+      <p style="margin-top:.6rem">המיינדפולנס מציע את אותו יעד — פחות להיסחף — דרך מנגנון <span class="key">הפוך</span>: לא חומה גבוהה יותר בין הגירוי לתגובה, אלא <span class="key">מרווח</span> ביניהם. לא לחסום את החוויה, אלא להגדיל את דרגות החופש בבחירת התגובה אליה. זה מה שהופך את "הטפלון" מהגנה נוקשה ליכולת ויסות גמישה — וזו בדיוק התנועה מ-Doing Mode ל-Being Mode.</p>
+    </div>
+  </div>
+
+  <div class="chapter" id="x-axes">
+    <div class="chapter-head"><span class="session-tag">צירים</span><h3>ארבעת צירי החיבור</h3></div>
+    <p class="chapter-lede">כל ציר: סוגיה ספציפית מהסיכום ← המנגנון מהספרות שפוגש אותה ← איך מעבירים ומה הקושי.</p>
+
+    <div class="axis" id="x-axis1">
+      <div class="axis-head">
+        <span class="axis-num">1</span>
+        <div>
+          <h4>תגובתיות, "טייס אוטומטי" והמשאלה ל"טפלון"</h4>
+          <span class="tagline">הציר המרכזי — נוגע בכל שלוש הסוגיות</span>
+        </div>
+      </div>
+      <div class="axis-grid">
+        <div class="axis-cell patient">
+          <div class="cap">▸ מה אצל דורון</div>
+          <ul>
+            <li>תנודה בין תקיפות-יתר להבלגה — "מחליק" לעמדות אוטומטיות מבלי לבחור.</li>
+            <li>מודלק על-ידי הסביבה: תלמיד, נהגת, ויכוח פוליטי, התרסה של מאיה.</li>
+            <li>משאלה מפורשת להיות "סטואי" / "טפלון" — פחות תגובתי, יותר בחירה.</li>
+            <li>רומינציה בתר-אירועית: שחזור אינטראקציות בחיפוש "המינון הנכון".</li>
+          </ul>
+        </div>
+        <div class="axis-cell mech">
+          <div class="cap">▸ המנגנון שפוגש</div>
+          <ul>
+            <li><b>מעבר Doing→Being:</b> יציאה מהטייס האוטומטי שמזהה פער ומגיב מיד.</li>
+            <li><b>מרחב הנשימה (3MBS):</b> "המרווח שמאפשר לבחור תגובה במקום להגיב".</li>
+            <li><b>שבירת רומינציה:</b> עיגון בתחושה גולמית מרעיב את לולאת השחזור.</li>
+            <li><b>דה-צנטרינג:</b> "יש מחשבה/דחף לתקוף" במקום "אני חייב לתקוף".</li>
+          </ul>
+        </div>
+      </div>
+      <div class="axis-quote">"רצון להפוך ליותר סטואי — פחות תגובתי לסביבה, בעל יכולת קבלה והתבוננות."<span>— דורון, פגישה 5</span></div>
+      <div class="axis-how"><b>איך מעבירים:</b> זה המסר שנמכר לו הכי טוב, כי הוא מנוסח בשפה שלו — שליטה ובחירה, לא הרפיה. ממסגרים את ה-3MBS כ"כלי חירום שמחזיר שליטה" ולא כתרגיל מרגיע. <b>המנוף:</b> "טפלון" אמיתי הוא לא שריון עבה יותר אלא מרווח גמיש יותר.</div>
+    </div>
+
+    <div class="axis" id="x-axis2">
+      <div class="axis-head">
+        <span class="axis-num">2</span>
+        <div>
+          <h4>הניתוק מהרגש ו"הפריבילגיה להרגיש"</h4>
+          <span class="tagline">הציר העמוק — נקודת הציר שכבר נפתחה בפגישה 5</span>
+        </div>
+      </div>
+      <div class="axis-grid">
+        <div class="axis-cell patient">
+          <div class="cap">▸ מה אצל דורון</div>
+          <ul>
+            <li>שנים של "אין לי פריבילגיה להתבוסס בתחושות" — מאבק גירושים, חמ"ל, אבל.</li>
+            <li>ניתוק רגשי כהגנה: "קהות חושים", אפילו בלוויות; תפקוד ללא הרגשה.</li>
+            <li>"חוב רגשי" שנצבר: הכלבה, חבר, המלחמה — לא מעובדים.</li>
+            <li>כבר הסכים עם המטפל ש"מותר לו להרגיש" — הסדק נפתח.</li>
+          </ul>
+        </div>
+        <div class="axis-cell mech">
+          <div class="cap">▸ המנגנון שפוגש</div>
+          <ul>
+            <li><b>סבילות רגשית / חשיפה אינטרוצפטיבית:</b> פנייה אל הרגש מוכיחה שהוא נסבל וחולף.</li>
+            <li><b>קבלה רדיקלית (Allowing):</b> לתת לחוויה הלא-נעימה להיות, במקום לרסן.</li>
+            <li><b>אי-שיפוטיות:</b> לפגוש כאב/חולשה בלי שכבת "אסור לי".</li>
+            <li><b>פירוק הימנעות חווייתית:</b> הניתוק הוא בדיוק הדפוס שהמנגנון מפרק.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="axis-quote">"יש לי את הפריבילגיה להרגיש, לקבל ולשהות עם החוויה הלא-נעימה."<span>— המשגת המטפל שדורון אימץ, פגישה 5</span></div>
+      <div class="axis-how"><b>איך מעבירים:</b> בזהירות ובטיטרציה — זה האזור הרגיש ביותר. מתחילים מהגוף, לא מהרגש, ובמינונים קצרים. <b>הקושי:</b> בדיוק כאן ההגנה תתנגד הכי חזק ("להרגיש זה לוקסוס/חולשה") — ולכן ההתנגדות עצמה היא החומר.</div>
+    </div>
+
+    <div class="axis" id="x-axis3">
+      <div class="axis-head">
+        <span class="axis-num">3</span>
+        <div>
+          <h4>חרדה, סטרס ופרשנות קטסטרופלית של הגוף</h4>
+          <span class="tagline">הציר הסומטי — הכי מוחשי וקל להדגמה</span>
+        </div>
+      </div>
+      <div class="axis-grid">
+        <div class="axis-cell patient">
+          <div class="cap">▸ מה אצל דורון</div>
+          <ul>
+            <li>התקף החרדה במיפוי המוח: תחושת גוף ← פרשנות קטסטרופלית ← הסלמה.</li>
+            <li>רעד ידיים פסיכוסומטי בתאונה ובכיתה — הגוף נושא את המתח.</li>
+            <li>פחד גבהים של "אמצע" — המערכת משתלטת חרף ההבנה הרציונלית.</li>
+            <li>סטרס מצטבר מהחמ"ל שחלחל לגוף "מבלי שהיה מודע אליו".</li>
+          </ul>
+        </div>
+        <div class="axis-cell mech">
+          <div class="cap">▸ המנגנון שפוגש</div>
+          <ul>
+            <li><b>הפרדת תחושה-מפרשנות:</b> "מה התחושה הגולמית? מה הסיפור שהמוח מספר?"</li>
+            <li><b>סריקת גוף מותאמת:</b> מ"חשיבה על" הגוף ל"חוויה של" תחושה, בקבלה.</li>
+            <li><b>זיהוי מוקדם של הפרודרום:</b> לתפוס את ההידוק הראשון לפני ההסלמה.</li>
+            <li><b>שינוי היחס ללחץ:</b> לא למנוע סטרס אלא להגביר סבילות לתחושותיו.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="axis-quote">"הרעידות אינן בעיה אורגנית — אלא תגובה פסיכוסומטית ישירה למצבי מתח."<span>— תובנת דורון עצמו, פגישה 5</span></div>
+      <div class="axis-how"><b>איך מעבירים:</b> דורון כבר הגיע לתובנה הזו לבד — זו נקודת אחיזה מצוינת. המטפל כבר עשה פסיכואדוקציה של Fight/Flight. <b>הקושי הקריטי:</b> רגישות אינטרוצפטיבית — מיקוד פנימי בנשימה עלול דווקא להחמיר חרדה. לכן עוגנים חיצוניים תחילה.</div>
+    </div>
+
+    <div class="axis" id="x-axis4">
+      <div class="axis-head">
+        <span class="axis-num">4</span>
+        <div>
+          <h4>זהות "האדם החזק" כמצב עשייה נוקשה</h4>
+          <span class="tagline">הציר שהופך את ההגנה למנוף</span>
+        </div>
+      </div>
+      <div class="axis-grid">
+        <div class="axis-cell patient">
+          <div class="cap">▸ מה אצל דורון</div>
+          <ul>
+            <li>זהות נרקיסיסטית של "אדם חזק": שליטה, תדמית, תפקוד ללא תנאי.</li>
+            <li>אינטלקטואליזציה ורציונליזציה כהגנות מרכזיות — מנתח במקום לחוות.</li>
+            <li>צורך לשלוט בסטינג, להרשים את המטפל, להתוות גבולות לטיפול.</li>
+            <li>הכול ממוסגר כ"ייעוץ" ולא "טיפול" — שמירה על עמדת הכוח.</li>
+          </ul>
+        </div>
+        <div class="axis-cell mech">
+          <div class="cap">▸ המנגנון שפוגש</div>
+          <ul>
+            <li><b>הבחנת Doing/Being:</b> "האדם החזק" הוא Doing Mode נוקשה שמופעל על הכול.</li>
+            <li><b>מצב הוויה כהרחבת כוח</b> — לא חולשה: "חוסן נוסף", לא "ויתור".</li>
+            <li><b>ICS ומצבי מוח</b> ניתנים לניסוח מדעי שמהדהד עם האינטלקט שלו.</li>
+            <li><b>נדידת מוח כ"חזרה = חיזוק שריר"</b> — שפת אימון שמדברת אליו.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="axis-how"><b>המהפך:</b> האינטלקטואליזציה היא גם המכשול הגדול וגם נקודת הכניסה. נכנסים דרך השער הקוגניטיבי (הוא שאל בעצמו "מה זה CBT?"), וממנו מובילים בהדרגה אל החוויה. שיחת המרפסת עם מאיה היא הוכחה שהוא <b>כבר יודע</b> להיות במצב הוויה — נשען על מה שקיים.</div>
+    </div>
+  </div>
+
+  <div class="chapter" id="x-issues">
+    <div class="chapter-head"><span class="session-tag intake">סוגיות</span><h3>החיבור לשלוש סוגיות הפנייה</h3></div>
+    <p class="chapter-lede">המכנה המשותף לשלוש הסוגיות שדורון הביא אינו תוכן שונה — אלא אותו דפוס של תגובתיות ואוטומטיות. לכן התערבות אחת נוגעת בכולן.</p>
+    <div class="issues">
+      <div class="issue">
+        <div class="ic">⚖️</div>
+        <h5>ויסות בינאישי</h5>
+        <p>התנודה בין תקיפות להבלגה היא בעיה של ויסות, לא של מיומנות תקשורת. כשהוא מוצף — נותרות שתי תגובות אוטומטיות בלבד.</p>
+        <div class="via">↳ המרווח של ה-3MBS מאפשר עמדה שלישית — אסרטיביות מווסתת.</div>
+      </div>
+      <div class="issue">
+        <div class="ic">🐺</div>
+        <h5>זוגיות ובדידות</h5>
+        <p>התנועה בין "תלות מוחלטת" ל"זאב בודד" נשענת על אותו ניתוק רגשי. הקושי להישאר עם פגיעות חוסם קרבה.</p>
+        <div class="via">↳ סבילות רגשית מרחיבה את היכולת לשהות עם צורך וקרבה בלי בריחה.</div>
+      </div>
+      <div class="issue">
+        <div class="ic">👧</div>
+        <h5>הקשר עם מאיה</h5>
+        <p>המוטיבציה החזקה ביותר. תגובתיות-יתר בעימותים, חרדת אובדן, ושחזור אינטראקציות מתוחות.</p>
+        <div class="via">↳ "לשמוע לפני שמגיבים" = תרגיל מיינדפולנס ממשי; נוכחות בהווה עם מאיה כפי שהיא.</div>
+      </div>
+    </div>
+    <div class="note" style="margin-top:1rem"><b>השורה התחתונה לרפרט:</b> אנחנו לא מטפלים בשלוש בעיות נפרדות. אנחנו מטפלים בדפוס אחד — תגובתיות אוטומטית מתוך מצב עשייה נוקשה — שמתבטא בשלוש זירות. זה מה שהופך את MBCT לבחירה קוהרנטית ולא למקבץ טכניקות.</div>
+  </div>
+
+  <div class="chapter" id="x-how">
+    <div class="chapter-head"><span class="session-tag">יישום</span><h3>איך זה מועבר — וכשהמנוף הוא גם המכשול</h3></div>
+    <p class="chapter-lede">העיקרון המארגן של העבודה עם דורון: כל מה שהופך אותו למתאים לפרוטוקול הוא גם מה שיתנגד לו. ההתנגדות אינה רעש — היא החומר הטיפולי.</p>
+    <div class="howgrid">
+      <div class="howcard lever">
+        <h5>🔑 המנופים — מה כבר עובד לטובתנו</h5>
+        <ul>
+          <li><b>משאלה מוצהרת:</b> הוא בעצמו רוצה להיות פחות תגובתי — היעד שלו והיעד של MBCT זהים.</li>
+          <li><b>שער קוגניטיבי:</b> סקרנות אינטלקטואלית ("מה זה CBT?") היא דרך כניסה דרך ה-ICS ומצבי המוח.</li>
+          <li><b>גראונדינג קיים:</b> מטע הזיתים — תרגול עיגון שכבר עובד, אפשר לבנות עליו.</li>
+          <li><b>הוכחת היכולת:</b> שיחת המרפסת והאומגה — הוא כבר התנסה במצב הוויה ובחשיפה מוצלחת.</li>
+          <li><b>נקודת הציר נפתחה:</b> כבר הסכים ל"פריבילגיה להרגיש" — הקרקע מוכנה.</li>
+        </ul>
+      </div>
+      <div class="howcard risk">
+        <h5>⚠️ המכשולים — אותם מאפיינים, בכיוון ההפוך</h5>
+        <ul>
+          <li><b>אינטלקטואליזציה:</b> ידבר <em>על</em> מיינדפולנס במקום לתרגל. מענה: מסגור קצר ← חוויה ← Inquiry, לא הסבר ארוך.</li>
+          <li><b>"להרגיש = חולשה":</b> ימסגר את ההימנעות כערך. מענה: שפת עלות-תועלת שלו עצמו.</li>
+          <li><b>צורך בשליטה:</b> ינסה "לנהל" את התרגול; פאניקה אינטרוצפטיבית. מענה: שפת NIA, עוגנים חיצוניים, טיטרציה.</li>
+          <li><b>גישה ביצועית:</b> "לא הצלחתי לרוקן את המוח". מענה: "החזרה היא התרגול".</li>
+          <li><b>MBCT כהגנה חדשה:</b> תרגול מושלם בלי שינוי רגשי. מענה: "מה קרה עם מאיה השבוע?"</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="chapter" id="x-scope">
+    <div class="chapter-head"><span class="session-tag synth">מיקוד</span><h3>גבולות המיקוד — מה כן ומה לא</h3></div>
+    <p class="chapter-lede">המרצה ביקש מיקוד, לא העמסה. בחרנו במכוון את מה שמיינדפולנס נוגע בו ישירות, והשארנו בחוץ סוגיות שמקומן בטיפול הכולל אך לא ברפרט הזה.</p>
+    <div class="scope">
+      <div class="col inn">
+        <h5>✅ בלב הרפרט</h5>
+        <ul>
+          <li>תגובתיות אוטומטית והמשאלה ל"טפלון"</li>
+          <li>הניתוק הרגשי ו"הפריבילגיה להרגיש"</li>
+          <li>החרדה והסטרס הסומטי (התקף החרדה, הרעד, פחד הגבהים)</li>
+          <li>"האדם החזק" כמצב עשייה נוקשה + האינטלקטואליזציה</li>
+          <li>שלוש סוגיות הפנייה כביטוי של דפוס אחד</li>
+        </ul>
+      </div>
+      <div class="col out">
+        <h5>◯ מוצנע / מחוץ למיקוד</h5>
+        <ul>
+          <li>ההמשגה הדינמית-נרקיסיסטית המלאה (רק כמה שמשרת את הקשיים)</li>
+          <li>מאבק המשמורת המשפטי ופרטי הגירושים</li>
+          <li>הסוגיה הפוליטית-לאומית ומשבר הזהות הדתית של מאיה</li>
+          <li>משבר התעסוקה וחיפוש העבודה</li>
+          <li>עיבוד עומק של האבל (שייך לשלב מאוחר בטיפול, לא לפרוטוקול הזה)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="thesis" style="margin-top:1.1rem">
+      <div class="lead" style="font-size:1.15rem">המשפט שמחבר הכול</div>
+      <p>דורון לא צריך פרוטוקול שיחליף את המחשבות שלו — הן מנוסחות היטב. הוא צריך פרוטוקול שישנה את <span class="key">היחס</span> אליהן ואל הגוף: מרווח במקום שריון, נוכחות במקום ניתוק, בחירה במקום טייס אוטומטי. זה בדיוק מה ש-MBCT עושה — וזה בדיוק מה שדורון, במילים שלו, כבר ביקש.</p>
+    </div>
+  </div>
+
+  <footer>שלב ג' · החיבור בין המטופל לפרוטוקול. השלב הבא (ד'): סדר הכנסת הכלים בפועל ותכנון היישום — ואז המצגת.</footer>
+</section>
+
+</main>
+</div>
+
+<script>
+/* ===== שליטה במוזיקה ===== */
+function toggleMusic() {
+  const audio = document.getElementById('bg-music');
+  const btn = document.getElementById('music-btn');
+  
+  if (audio.paused) {
+    audio.play().catch(()=>{});
+    btn.innerHTML = '🔊 עצור שיר';
+  } else {
+    audio.pause();
+    btn.innerHTML = '🔈 נגן שיר';
+  }
+}
+
+/* ===== שער סיסמה ===== */
+function checkPass(){
+  const v = document.getElementById('gate-input').value;
+  if(v === "AsafTheDaddy"){
+    document.getElementById('gate').classList.add('hidden');
+    document.body.style.overflow='';
+    
+    // הפעלת המוזיקה (בווליום 30% כדי לא להבהיל)
+    const audio = document.getElementById('bg-music');
+    audio.volume = 0.3; 
+    audio.play().catch(e => console.log("הדפדפן חסם את הניגון האוטומטי:", e));
+    
+  } else {
+    document.getElementById('gate-err').textContent = "סיסמה שגויה, נסו שוב.";
+    document.getElementById('gate-input').value='';
+    document.getElementById('gate-input').focus();
+  }
+}
+document.body.style.overflow='hidden';
+window.addEventListener('DOMContentLoaded',()=>document.getElementById('gate-input').focus());
+
+function switchTab(which){
+  const tabs = ['full','brief','mbct','match'];
+  tabs.forEach(t=>{
+    const on = (t===which);
+    document.getElementById('pane-'+t).classList.toggle('visible', on);
+    document.getElementById('nav-'+t).classList.toggle('visible', on);
+    const btn = document.getElementById('btn-'+t);
+    btn.classList.toggle('active', on);
+    btn.setAttribute('aria-selected', on);
+  });
+  window.scrollTo({top:0});
+}
+function toggleAll(open){
+  const pane = document.querySelector('.pane.visible');
+  pane.querySelectorAll('details.acc').forEach(d=>d.open=open);
+}
+/* scrollspy */
+const links = [...document.querySelectorAll('.node ul a')];
+const targets = links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const io = new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      links.forEach(l=>l.classList.toggle('active', l.getAttribute('href')==='#'+e.target.id));
+    }
+  });
+},{rootMargin:'-15% 0px -70% 0px'});
+targets.forEach(t=>io.observe(t));
+/* פתיחת אקורדיון בעת ניווט מהתפריט */
+document.querySelectorAll('.sidebar a[href^="#"]').forEach(a=>{
+  a.addEventListener('click',()=>{
+    const t = document.querySelector(a.getAttribute('href'));
+    if(t && t.tagName==='DETAILS') t.open = true;
+  });
+});
+</script>
+</body>
+</html>
